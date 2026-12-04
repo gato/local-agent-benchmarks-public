@@ -1,0 +1,1124 @@
+{
+  "archive_sha256": "aa4e45c6dc31e929501fac2224ef76a33b0625f3514ff1f2f61cbf7b2a4f1c86",
+  "human_sha256": "215abe46e6b77e62d34756b2daf0e492d50e5a33b41adce93c5d72f3a8e81f25",
+  "repairs": [
+    {
+      "added_lines": 4,
+      "after_failures": [
+        {
+          "id": "move_forward",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0.8001000000000005,
+            "right": 0,
+            "visualChangedRatio": 0.034505208333333336
+          },
+          "status": "FAIL"
+        }
+      ],
+      "after_pass": 13,
+      "after_sha": "7ce3140ed9f70f6a1355452cfc7cbfe517bf52cc59ce99ace6a1cb7e242b811c",
+      "before_failures": [
+        {
+          "id": "strafe_left",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0,
+            "right": 0.8001,
+            "visualChangedRatio": 0.9791666666666666
+          },
+          "status": "FAIL"
+        },
+        {
+          "id": "strafe_right",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0,
+            "right": -0.8001,
+            "visualChangedRatio": 0.3444010416666667
+          },
+          "status": "FAIL"
+        }
+      ],
+      "before_pass": 12,
+      "before_sha": "6f4fea2a9a18db40e4ad451eca0e896596ecb8649304c1a8898f846416755611",
+      "comparison": "diagnostic",
+      "decision": "repair",
+      "duration_ms": 464596,
+      "fixed": [
+        "strafe_left",
+        "strafe_right"
+      ],
+      "metrics": {
+        "agentEndEvents": 1,
+        "assistantMessages": 7,
+        "inputTokensObserved": 18375,
+        "outputTokensObserved": 17720,
+        "parsedJsonEvents": 17122,
+        "toolExecutionStarts": 7
+      },
+      "regressed": [
+        "move_forward"
+      ],
+      "removed_lines": 4,
+      "repair": 1,
+      "slot": "004-D",
+      "status": "completed",
+      "visual_only_target": false
+    },
+    {
+      "added_lines": 8,
+      "after_failures": [
+        {
+          "id": "strafe_left",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0.30000000000000004,
+            "right": -0.30000000000000004,
+            "visualChangedRatio": 0.23697916666666666
+          },
+          "status": "FAIL"
+        }
+      ],
+      "after_pass": 13,
+      "after_sha": "85c3bc8124c289ddc024fceb5a0122b44b9b26761445cd84e76b978bdd2bbd1c",
+      "before_failures": [
+        {
+          "id": "move_forward",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0.8001000000000005,
+            "right": 0,
+            "visualChangedRatio": 0.034505208333333336
+          },
+          "status": "FAIL"
+        }
+      ],
+      "before_pass": 13,
+      "before_sha": "7ce3140ed9f70f6a1355452cfc7cbfe517bf52cc59ce99ace6a1cb7e242b811c",
+      "comparison": "diagnostic",
+      "decision": "repair",
+      "duration_ms": 169846,
+      "fixed": [
+        "move_forward"
+      ],
+      "metrics": {
+        "agentEndEvents": 1,
+        "assistantMessages": 8,
+        "inputTokensObserved": 17346,
+        "outputTokensObserved": 6113,
+        "parsedJsonEvents": 5924,
+        "toolExecutionStarts": 8
+      },
+      "regressed": [
+        "strafe_left"
+      ],
+      "removed_lines": 8,
+      "repair": 2,
+      "slot": "004-D",
+      "status": "completed",
+      "visual_only_target": true
+    },
+    {
+      "added_lines": 6,
+      "after_failures": [],
+      "after_pass": 14,
+      "after_sha": "55233fb7937d5614f05b64395b8e1d6d6ac7daacc24b384423d64c87044ca7c2",
+      "before_failures": [
+        {
+          "id": "strafe_left",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0,
+            "right": 0.7998000000000003,
+            "visualChangedRatio": 0.94140625
+          },
+          "status": "FAIL"
+        },
+        {
+          "id": "strafe_right",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0,
+            "right": -0.7998000000000001,
+            "visualChangedRatio": 0.3763020833333333
+          },
+          "status": "FAIL"
+        }
+      ],
+      "before_pass": 12,
+      "before_sha": "87bc670b980b19a58d78d6dc013cc4ebf3c0ec96c3d767f4424c212a53662aab",
+      "comparison": "diagnostic",
+      "decision": "repair",
+      "duration_ms": 126385,
+      "fixed": [
+        "strafe_left",
+        "strafe_right"
+      ],
+      "metrics": {
+        "agentEndEvents": 1,
+        "assistantMessages": 7,
+        "inputTokensObserved": 20782,
+        "outputTokensObserved": 3847,
+        "parsedJsonEvents": 3634,
+        "toolExecutionStarts": 6
+      },
+      "regressed": [],
+      "removed_lines": 6,
+      "repair": 1,
+      "slot": "011-D",
+      "status": "completed",
+      "visual_only_target": false
+    },
+    {
+      "added_lines": 2,
+      "after_failures": [
+        {
+          "id": "move_backward",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": -0.7998000000000001,
+            "right": -4.897362549790266e-17,
+            "visualChangedRatio": 0.032552083333333336
+          },
+          "status": "FAIL"
+        }
+      ],
+      "after_pass": 13,
+      "after_sha": "42f00e8f18c32f5c0de1ea3efcdf18aeae139f2d1472b460a3bcc406bac8ce0f",
+      "before_failures": [
+        {
+          "id": "move_backward",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": -0.8000999999999998,
+            "right": -4.8991995199889853e-17,
+            "visualChangedRatio": 0.032552083333333336
+          },
+          "status": "FAIL"
+        },
+        {
+          "id": "strafe_left",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": -4.897362549790262e-17,
+            "right": 0.7997999999999994,
+            "visualChangedRatio": 0.3743489583333333
+          },
+          "status": "FAIL"
+        },
+        {
+          "id": "strafe_right",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 4.899199519988984e-17,
+            "right": -0.8000999999999996,
+            "visualChangedRatio": 0.9153645833333334
+          },
+          "status": "FAIL"
+        }
+      ],
+      "before_pass": 11,
+      "before_sha": "bd0693e3804a36e12d9238c6af425a86b0dd81c4ef7319d8d8050906fca7cf09",
+      "comparison": "diagnostic",
+      "decision": "repair",
+      "duration_ms": 165556,
+      "fixed": [
+        "strafe_left",
+        "strafe_right"
+      ],
+      "metrics": {
+        "agentEndEvents": 1,
+        "assistantMessages": 6,
+        "inputTokensObserved": 16166,
+        "outputTokensObserved": 6110,
+        "parsedJsonEvents": 5816,
+        "toolExecutionStarts": 5
+      },
+      "regressed": [],
+      "removed_lines": 2,
+      "repair": 1,
+      "slot": "013-D",
+      "status": "completed",
+      "visual_only_target": false
+    },
+    {
+      "added_lines": 0,
+      "after_failures": [
+        {
+          "id": "move_backward",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": -0.8000999999999994,
+            "right": -4.899199519988983e-17,
+            "visualChangedRatio": 0.032552083333333336
+          },
+          "status": "FAIL"
+        }
+      ],
+      "after_pass": 13,
+      "after_sha": "42f00e8f18c32f5c0de1ea3efcdf18aeae139f2d1472b460a3bcc406bac8ce0f",
+      "before_failures": [
+        {
+          "id": "move_backward",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": -0.7998000000000001,
+            "right": -4.897362549790266e-17,
+            "visualChangedRatio": 0.032552083333333336
+          },
+          "status": "FAIL"
+        }
+      ],
+      "before_pass": 13,
+      "before_sha": "42f00e8f18c32f5c0de1ea3efcdf18aeae139f2d1472b460a3bcc406bac8ce0f",
+      "comparison": "independent_final_after_timeout",
+      "decision": "repair",
+      "duration_ms": 480016,
+      "fixed": [],
+      "metrics": {
+        "agentEndEvents": 0,
+        "assistantMessages": 5,
+        "inputTokensObserved": 16754,
+        "outputTokensObserved": 12609,
+        "parsedJsonEvents": 17555,
+        "toolExecutionStarts": 5
+      },
+      "regressed": [],
+      "removed_lines": 0,
+      "repair": 2,
+      "slot": "013-D",
+      "status": "timeout",
+      "visual_only_target": true
+    },
+    {
+      "added_lines": 1,
+      "after_failures": [
+        {
+          "id": "move_backward",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": -0.7494999999999996,
+            "right": 0,
+            "visualChangedRatio": 0.005859375
+          },
+          "status": "FAIL"
+        }
+      ],
+      "after_pass": 13,
+      "after_sha": "73f598fe880ff8a4c64ee3a4290efb6ecdf7692f857f8233da4d3c3a5c42cbfd",
+      "before_failures": [
+        {
+          "id": "move_backward",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": -0.7499999999999996,
+            "right": 0,
+            "visualChangedRatio": 0.005859375
+          },
+          "status": "FAIL"
+        }
+      ],
+      "before_pass": 13,
+      "before_sha": "b9bc63eab8fa1908c32cf1c9bc4ec432c47108ceb8fed5a8f2a6dd0e79e9f7e4",
+      "comparison": "independent_final_after_timeout",
+      "decision": "repair",
+      "duration_ms": 480020,
+      "fixed": [],
+      "metrics": {
+        "agentEndEvents": 0,
+        "assistantMessages": 10,
+        "inputTokensObserved": 25147,
+        "outputTokensObserved": 16359,
+        "parsedJsonEvents": 16400,
+        "toolExecutionStarts": 10
+      },
+      "regressed": [],
+      "removed_lines": 1,
+      "repair": 1,
+      "slot": "018-D",
+      "status": "timeout",
+      "visual_only_target": true
+    },
+    {
+      "added_lines": 1,
+      "after_failures": [
+        {
+          "id": "move_backward",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": -0.9334499999999992,
+            "right": 0,
+            "visualChangedRatio": 0.009114583333333334
+          },
+          "status": "FAIL"
+        },
+        {
+          "id": "strafe_left",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0,
+            "right": 0.7461999999999986,
+            "visualChangedRatio": 0.14583333333333334
+          },
+          "status": "FAIL"
+        },
+        {
+          "id": "strafe_right",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0,
+            "right": -0.7467599999999992,
+            "visualChangedRatio": 0.17838541666666666
+          },
+          "status": "FAIL"
+        }
+      ],
+      "after_pass": 11,
+      "after_sha": "5a46a9fa9c67431c50ba619f63af9676fbdcd23255c0ff45698e93408db45ed8",
+      "before_failures": [
+        {
+          "id": "move_forward",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0,
+            "right": 0,
+            "visualChangedRatio": 0
+          },
+          "status": "FAIL"
+        },
+        {
+          "id": "move_backward",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0,
+            "right": 0,
+            "visualChangedRatio": 0
+          },
+          "status": "FAIL"
+        },
+        {
+          "id": "strafe_left",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0,
+            "right": 0,
+            "visualChangedRatio": 0
+          },
+          "status": "FAIL"
+        },
+        {
+          "id": "strafe_right",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0,
+            "right": 0,
+            "visualChangedRatio": 0
+          },
+          "status": "FAIL"
+        }
+      ],
+      "before_pass": 10,
+      "before_sha": "4e1e6ca1048779ce6d43b25cf973ae167edc873fb2b1448d843b60e36c02cd3e",
+      "comparison": "diagnostic",
+      "decision": "repair",
+      "duration_ms": 101520,
+      "fixed": [
+        "move_forward"
+      ],
+      "metrics": {
+        "agentEndEvents": 1,
+        "assistantMessages": 6,
+        "inputTokensObserved": 14940,
+        "outputTokensObserved": 3508,
+        "parsedJsonEvents": 3303,
+        "toolExecutionStarts": 5
+      },
+      "regressed": [],
+      "removed_lines": 1,
+      "repair": 1,
+      "slot": "024-D",
+      "status": "completed",
+      "visual_only_target": false
+    },
+    {
+      "added_lines": 2,
+      "after_failures": [
+        {
+          "id": "move_backward",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": -0.9334499999999997,
+            "right": 0,
+            "visualChangedRatio": 0.009114583333333334
+          },
+          "status": "FAIL"
+        }
+      ],
+      "after_pass": 13,
+      "after_sha": "a0fc10b9f033cf6792f43625f427b8bb18624697e87020a7db964074421015d3",
+      "before_failures": [
+        {
+          "id": "move_backward",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": -0.9334499999999992,
+            "right": 0,
+            "visualChangedRatio": 0.009114583333333334
+          },
+          "status": "FAIL"
+        },
+        {
+          "id": "strafe_left",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0,
+            "right": 0.7461999999999986,
+            "visualChangedRatio": 0.14583333333333334
+          },
+          "status": "FAIL"
+        },
+        {
+          "id": "strafe_right",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0,
+            "right": -0.7467599999999992,
+            "visualChangedRatio": 0.17838541666666666
+          },
+          "status": "FAIL"
+        }
+      ],
+      "before_pass": 11,
+      "before_sha": "5a46a9fa9c67431c50ba619f63af9676fbdcd23255c0ff45698e93408db45ed8",
+      "comparison": "diagnostic",
+      "decision": "repair",
+      "duration_ms": 86819,
+      "fixed": [
+        "strafe_left",
+        "strafe_right"
+      ],
+      "metrics": {
+        "agentEndEvents": 1,
+        "assistantMessages": 6,
+        "inputTokensObserved": 15278,
+        "outputTokensObserved": 2867,
+        "parsedJsonEvents": 2725,
+        "toolExecutionStarts": 5
+      },
+      "regressed": [],
+      "removed_lines": 2,
+      "repair": 2,
+      "slot": "024-D",
+      "status": "completed",
+      "visual_only_target": false
+    },
+    {
+      "added_lines": 6,
+      "after_failures": [],
+      "after_pass": 14,
+      "after_sha": "2b62777da1c2e2feb6bb32734687afd1106bfcbee531a6a0c4149c47206c6763",
+      "before_failures": [
+        {
+          "id": "strafe_left",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0,
+            "right": 0.8000999999999996,
+            "visualChangedRatio": 0.052083333333333336
+          },
+          "status": "FAIL"
+        },
+        {
+          "id": "strafe_right",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": 0,
+            "right": -0.7995000000000001,
+            "visualChangedRatio": 0.10286458333333333
+          },
+          "status": "FAIL"
+        }
+      ],
+      "before_pass": 12,
+      "before_sha": "12326b530df9cbac7b7c40c47856201679e96c9f3a980725dfdc0c488ec5d51d",
+      "comparison": "diagnostic",
+      "decision": "repair",
+      "duration_ms": 94998,
+      "fixed": [
+        "strafe_left",
+        "strafe_right"
+      ],
+      "metrics": {
+        "agentEndEvents": 1,
+        "assistantMessages": 6,
+        "inputTokensObserved": 16887,
+        "outputTokensObserved": 3023,
+        "parsedJsonEvents": 2878,
+        "toolExecutionStarts": 5
+      },
+      "regressed": [],
+      "removed_lines": 6,
+      "repair": 1,
+      "slot": "027-D",
+      "status": "completed",
+      "visual_only_target": false
+    },
+    {
+      "added_lines": 0,
+      "after_failures": [
+        {
+          "id": "move_backward",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": -0.24990000000000046,
+            "right": 0,
+            "visualChangedRatio": 0.0234375
+          },
+          "status": "FAIL"
+        }
+      ],
+      "after_pass": 13,
+      "after_sha": "0082f8c112cc10b3fea19ba8d9daa3b053f1199450d30e699451e3022a726ce9",
+      "before_failures": [
+        {
+          "id": "move_backward",
+          "metrics": {
+            "deltaAngle": 0,
+            "forward": -0.24990000000000068,
+            "right": 0,
+            "visualChangedRatio": 0.0234375
+          },
+          "status": "FAIL"
+        }
+      ],
+      "before_pass": 13,
+      "before_sha": "0082f8c112cc10b3fea19ba8d9daa3b053f1199450d30e699451e3022a726ce9",
+      "comparison": "independent_final_after_timeout",
+      "decision": "repair",
+      "duration_ms": 480020,
+      "fixed": [],
+      "metrics": {
+        "agentEndEvents": 0,
+        "assistantMessages": 3,
+        "inputTokensObserved": 16444,
+        "outputTokensObserved": 12510,
+        "parsedJsonEvents": 17823,
+        "toolExecutionStarts": 3
+      },
+      "regressed": [],
+      "removed_lines": 0,
+      "repair": 1,
+      "slot": "038-D",
+      "status": "timeout",
+      "visual_only_target": true
+    }
+  ],
+  "runs": [
+    {
+      "agent_ms": 2414829,
+      "diagnostic_ms": 33457,
+      "diagnostics": 3,
+      "final": "FAIL",
+      "gatekeeper_ms": 40839,
+      "gatekeepers": [
+        {
+          "decision": "repair",
+          "duration_ms": 9543,
+          "metrics": {
+            "agentEndEvents": 1,
+            "assistantMessages": 1,
+            "inputTokensObserved": 2139,
+            "outputTokensObserved": 315,
+            "parsedJsonEvents": 327,
+            "toolExecutionStarts": 0
+          },
+          "phase": "gatekeeper-00"
+        },
+        {
+          "decision": "repair",
+          "duration_ms": 13375,
+          "metrics": {
+            "agentEndEvents": 1,
+            "assistantMessages": 1,
+            "inputTokensObserved": 2139,
+            "outputTokensObserved": 513,
+            "parsedJsonEvents": 522,
+            "toolExecutionStarts": 0
+          },
+          "phase": "gatekeeper-01"
+        },
+        {
+          "decision": "stop",
+          "duration_ms": 17921,
+          "metrics": {
+            "agentEndEvents": 1,
+            "assistantMessages": 1,
+            "inputTokensObserved": 2139,
+            "outputTokensObserved": 744,
+            "parsedJsonEvents": 740,
+            "toolExecutionStarts": 0
+          },
+          "phase": "gatekeeper-02"
+        }
+      ],
+      "human_checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "n",
+        "strafe_right": "n",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "human_playable": "y",
+      "slot": "004-D"
+    },
+    {
+      "agent_ms": 32865,
+      "diagnostic_ms": 0,
+      "diagnostics": 0,
+      "final": "NO_SUBMISSION",
+      "gatekeeper_ms": 0,
+      "gatekeepers": [],
+      "human_checks": {
+        "browser_loads": "u",
+        "enemy_can_be_defeated": "u",
+        "enemy_takes_damage": "u",
+        "hud_unobstructed": "u",
+        "interactive_game_starts": "u",
+        "move_backward": "u",
+        "move_forward": "u",
+        "runtime_clean": "u",
+        "strafe_left": "u",
+        "strafe_right": "u",
+        "turn_left": "u",
+        "turn_right": "u",
+        "visible_3d_scene": "u",
+        "weapon_fires": "u"
+      },
+      "human_playable": "u",
+      "slot": "006-D"
+    },
+    {
+      "agent_ms": 2900671,
+      "diagnostic_ms": 22052,
+      "diagnostics": 2,
+      "final": "PASS",
+      "gatekeeper_ms": 30256,
+      "gatekeepers": [
+        {
+          "decision": "repair",
+          "duration_ms": 20167,
+          "metrics": {
+            "agentEndEvents": 1,
+            "assistantMessages": 1,
+            "inputTokensObserved": 2138,
+            "outputTokensObserved": 846,
+            "parsedJsonEvents": 845,
+            "toolExecutionStarts": 0
+          },
+          "phase": "gatekeeper-00"
+        },
+        {
+          "decision": "accept",
+          "duration_ms": 10089,
+          "metrics": {
+            "agentEndEvents": 1,
+            "assistantMessages": 1,
+            "inputTokensObserved": 2138,
+            "outputTokensObserved": 350,
+            "parsedJsonEvents": 349,
+            "toolExecutionStarts": 0
+          },
+          "phase": "gatekeeper-01"
+        }
+      ],
+      "human_checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "human_playable": "y",
+      "slot": "011-D"
+    },
+    {
+      "agent_ms": 3123568,
+      "diagnostic_ms": 28503,
+      "diagnostics": 2,
+      "final": "FAIL",
+      "gatekeeper_ms": 36408,
+      "gatekeepers": [
+        {
+          "decision": "repair",
+          "duration_ms": 20796,
+          "metrics": {
+            "agentEndEvents": 1,
+            "assistantMessages": 1,
+            "inputTokensObserved": 2140,
+            "outputTokensObserved": 875,
+            "parsedJsonEvents": 869,
+            "toolExecutionStarts": 0
+          },
+          "phase": "gatekeeper-00"
+        },
+        {
+          "decision": "repair",
+          "duration_ms": 15612,
+          "metrics": {
+            "agentEndEvents": 1,
+            "assistantMessages": 1,
+            "inputTokensObserved": 2140,
+            "outputTokensObserved": 628,
+            "parsedJsonEvents": 638,
+            "toolExecutionStarts": 0
+          },
+          "phase": "gatekeeper-01"
+        }
+      ],
+      "human_checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "human_playable": "y",
+      "slot": "013-D"
+    },
+    {
+      "agent_ms": 2765338,
+      "diagnostic_ms": 11178,
+      "diagnostics": 1,
+      "final": "FAIL",
+      "gatekeeper_ms": 17417,
+      "gatekeepers": [
+        {
+          "decision": "repair",
+          "duration_ms": 17417,
+          "metrics": {
+            "agentEndEvents": 1,
+            "assistantMessages": 1,
+            "inputTokensObserved": 2137,
+            "outputTokensObserved": 712,
+            "parsedJsonEvents": 717,
+            "toolExecutionStarts": 0
+          },
+          "phase": "gatekeeper-00"
+        }
+      ],
+      "human_checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "human_playable": "y",
+      "slot": "018-D"
+    },
+    {
+      "agent_ms": 2762464,
+      "diagnostic_ms": 46045,
+      "diagnostics": 3,
+      "final": "FAIL",
+      "gatekeeper_ms": 52538,
+      "gatekeepers": [
+        {
+          "decision": "repair",
+          "duration_ms": 21993,
+          "metrics": {
+            "agentEndEvents": 1,
+            "assistantMessages": 1,
+            "inputTokensObserved": 2139,
+            "outputTokensObserved": 941,
+            "parsedJsonEvents": 945,
+            "toolExecutionStarts": 0
+          },
+          "phase": "gatekeeper-00"
+        },
+        {
+          "decision": "repair",
+          "duration_ms": 17607,
+          "metrics": {
+            "agentEndEvents": 1,
+            "assistantMessages": 1,
+            "inputTokensObserved": 2139,
+            "outputTokensObserved": 745,
+            "parsedJsonEvents": 736,
+            "toolExecutionStarts": 0
+          },
+          "phase": "gatekeeper-01"
+        },
+        {
+          "decision": "stop",
+          "duration_ms": 12938,
+          "metrics": {
+            "agentEndEvents": 1,
+            "assistantMessages": 1,
+            "inputTokensObserved": 2139,
+            "outputTokensObserved": 510,
+            "parsedJsonEvents": 519,
+            "toolExecutionStarts": 0
+          },
+          "phase": "gatekeeper-02"
+        }
+      ],
+      "human_checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "human_playable": "y",
+      "slot": "024-D"
+    },
+    {
+      "agent_ms": 1532247,
+      "diagnostic_ms": 22239,
+      "diagnostics": 2,
+      "final": "PASS",
+      "gatekeeper_ms": 35565,
+      "gatekeepers": [
+        {
+          "decision": "repair",
+          "duration_ms": 25738,
+          "metrics": {
+            "agentEndEvents": 1,
+            "assistantMessages": 1,
+            "inputTokensObserved": 2138,
+            "outputTokensObserved": 1130,
+            "parsedJsonEvents": 1123,
+            "toolExecutionStarts": 0
+          },
+          "phase": "gatekeeper-00"
+        },
+        {
+          "decision": "accept",
+          "duration_ms": 9827,
+          "metrics": {
+            "agentEndEvents": 1,
+            "assistantMessages": 1,
+            "inputTokensObserved": 2138,
+            "outputTokensObserved": 345,
+            "parsedJsonEvents": 343,
+            "toolExecutionStarts": 0
+          },
+          "phase": "gatekeeper-01"
+        }
+      ],
+      "human_checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "human_playable": "y",
+      "slot": "027-D"
+    },
+    {
+      "agent_ms": 3320169,
+      "diagnostic_ms": 15612,
+      "diagnostics": 1,
+      "final": "FAIL",
+      "gatekeeper_ms": 29241,
+      "gatekeepers": [
+        {
+          "decision": null,
+          "duration_ms": 29241,
+          "metrics": {
+            "agentEndEvents": 1,
+            "assistantMessages": 1,
+            "inputTokensObserved": 2139,
+            "outputTokensObserved": 1309,
+            "parsedJsonEvents": 1303,
+            "toolExecutionStarts": 0
+          },
+          "phase": "gatekeeper-00"
+        }
+      ],
+      "human_checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "n",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "n",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "human_playable": "y",
+      "slot": "029-D"
+    },
+    {
+      "agent_ms": 50734,
+      "diagnostic_ms": 0,
+      "diagnostics": 0,
+      "final": "NO_SUBMISSION",
+      "gatekeeper_ms": 0,
+      "gatekeepers": [],
+      "human_checks": {
+        "browser_loads": "u",
+        "enemy_can_be_defeated": "u",
+        "enemy_takes_damage": "u",
+        "hud_unobstructed": "u",
+        "interactive_game_starts": "u",
+        "move_backward": "u",
+        "move_forward": "u",
+        "runtime_clean": "u",
+        "strafe_left": "u",
+        "strafe_right": "u",
+        "turn_left": "u",
+        "turn_right": "u",
+        "visible_3d_scene": "u",
+        "weapon_fires": "u"
+      },
+      "human_playable": "u",
+      "slot": "035-D"
+    },
+    {
+      "agent_ms": 2503546,
+      "diagnostic_ms": 15235,
+      "diagnostics": 1,
+      "final": "FAIL",
+      "gatekeeper_ms": 12652,
+      "gatekeepers": [
+        {
+          "decision": "repair",
+          "duration_ms": 12652,
+          "metrics": {
+            "agentEndEvents": 1,
+            "assistantMessages": 1,
+            "inputTokensObserved": 2140,
+            "outputTokensObserved": 467,
+            "parsedJsonEvents": 474,
+            "toolExecutionStarts": 0
+          },
+          "phase": "gatekeeper-00"
+        }
+      ],
+      "human_checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "human_playable": "y",
+      "slot": "038-D"
+    }
+  ],
+  "totals": {
+    "agent_ms": 21406431,
+    "all": {
+      "count": 10,
+      "duration_ms": 2649776,
+      "input_tokens": 178119,
+      "output_tokens": 84666,
+      "tool_calls": 59
+    },
+    "completed": {
+      "count": 7,
+      "duration_ms": 1209720,
+      "input_tokens": 119774,
+      "output_tokens": 43188,
+      "tool_calls": 41
+    },
+    "diagnostic_ms": 194321,
+    "fixed": 12,
+    "gatekeeper_ms": 254916,
+    "pass_conversion": {
+      "count": 2,
+      "duration_ms": 221383,
+      "input_tokens": 37669,
+      "output_tokens": 6870,
+      "tool_calls": 11
+    },
+    "regressed": 2,
+    "timeout": {
+      "count": 3,
+      "duration_ms": 1440056,
+      "input_tokens": 58345,
+      "output_tokens": 41478,
+      "tool_calls": 18
+    },
+    "visual_only_target": {
+      "count": 4,
+      "duration_ms": 1609902,
+      "input_tokens": 75691,
+      "output_tokens": 47591,
+      "tool_calls": 26
+    }
+  }
+}

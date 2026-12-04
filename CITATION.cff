@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite these research materials if you use them. Cite the companion article when discussing its findings."
+title: "Getting More Miles per Gallon from Local LLMs — Marathon v023 research materials"
+authors:
+  - given-names: "Marcelo"
+    family-names: "Glezer"
+version: "1.0.0"
+type: dataset
+repository-code: "https://github.com/gato/local-agent-benchmarks-public"
+url: "https://gato.github.io/research/more-miles-per-gallon/"
+license:
+  - MIT
+  - CC-BY-4.0

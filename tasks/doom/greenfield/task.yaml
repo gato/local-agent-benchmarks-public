@@ -1,0 +1,68 @@
+
+# Local Agent Benchmarks — DOOM greenfield generation
+# Contract version 1. Paths are relative to this task.yaml directory.
+# This is a proposed benchmark contract; generic runner support is W3.5 work.
+
+schema_version: 1
+id: doom-greenfield-v1
+kind: browser-game
+
+description: >-
+  Generate a DOOM-like browser game in a fresh workspace from the original
+  unmodified prompt. Evaluate observable browser behavior without relying on
+  a particular HTML filename, canvas ID, JavaScript state variable, or DOM layout.
+
+prompt:
+  file: prompts/original.txt
+
+initial_workspace:
+  mode: empty
+
+submission:
+  type: browser-application
+  entrypoints:
+    - index.html
+    - doom.html
+  discover_other_html: true
+  allow_external_network: false
+
+startup:
+  # Candidate actions, not an instruction to execute all actions in sequence.
+  # The runner must record the chosen action and its observable outcome.
+  actions:
+    - click_visible_start
+    - click_canvas
+    - press_enter
+    - press_space
+  timeout_ms: 5000
+  pointer_lock: native
+
+controls:
+  # Candidate controls; a game need not implement all of them.
+  # Unsupported or unverifiable behavior must not count as PASS.
+  rotate:
+    - ArrowRight
+    - ArrowLeft
+    - e
+    - q
+    - mouse
+  move:
+    - w
+    - a
+    - s
+    - d
+    - ArrowUp
+    - ArrowDown
+
+acceptance:
+  required:
+    - browser_loads
+    - interactive_game_starts
+    - visible_3d_scene
+    - camera_rotation_changes_scene
+    - player_translation_works
+  inconclusive_policy: report_separately
+
+limits:
+  browser_timeout_ms: 15000
+  settle_ms: 700

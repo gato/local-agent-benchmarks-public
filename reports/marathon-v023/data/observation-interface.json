@@ -1,0 +1,3780 @@
+{
+  "archive_sha256": "aa4e45c6dc31e929501fac2224ef76a33b0625f3514ff1f2f61cbf7b2a4f1c86",
+  "checks": {
+    "browser_loads": {
+      "PASS/n": 2,
+      "PASS/y": 36
+    },
+    "enemy_can_be_defeated": {
+      "FAIL/n": 1,
+      "FAIL/u": 1,
+      "FAIL/y": 1,
+      "INCONCLUSIVE/u": 6,
+      "INCONCLUSIVE/y": 1,
+      "PASS/u": 1,
+      "PASS/y": 27
+    },
+    "enemy_takes_damage": {
+      "FAIL/n": 1,
+      "FAIL/u": 1,
+      "INCONCLUSIVE/u": 6,
+      "INCONCLUSIVE/y": 1,
+      "PASS/u": 1,
+      "PASS/y": 28
+    },
+    "hud_unobstructed": {
+      "INCONCLUSIVE/u": 2,
+      "INCONCLUSIVE/y": 2,
+      "PASS/n": 1,
+      "PASS/u": 4,
+      "PASS/y": 29
+    },
+    "interactive_game_starts": {
+      "FAIL/n": 1,
+      "INCONCLUSIVE/n": 1,
+      "INCONCLUSIVE/y": 1,
+      "PASS/n": 2,
+      "PASS/y": 33
+    },
+    "move_backward": {
+      "FAIL/n": 1,
+      "FAIL/y": 12,
+      "INCONCLUSIVE/n": 2,
+      "INCONCLUSIVE/u": 4,
+      "INCONCLUSIVE/y": 1,
+      "PASS/n": 1,
+      "PASS/y": 17
+    },
+    "move_forward": {
+      "FAIL/n": 1,
+      "FAIL/y": 3,
+      "INCONCLUSIVE/n": 3,
+      "INCONCLUSIVE/u": 3,
+      "INCONCLUSIVE/y": 1,
+      "PASS/n": 1,
+      "PASS/y": 26
+    },
+    "runtime_clean": {
+      "FAIL/n": 7,
+      "INCONCLUSIVE/y": 1,
+      "PASS/n": 3,
+      "PASS/y": 27
+    },
+    "strafe_left": {
+      "FAIL/n": 5,
+      "FAIL/y": 4,
+      "INCONCLUSIVE/n": 2,
+      "INCONCLUSIVE/u": 4,
+      "INCONCLUSIVE/y": 1,
+      "PASS/n": 1,
+      "PASS/y": 21
+    },
+    "strafe_right": {
+      "FAIL/n": 4,
+      "FAIL/y": 4,
+      "INCONCLUSIVE/n": 2,
+      "INCONCLUSIVE/u": 4,
+      "INCONCLUSIVE/y": 1,
+      "PASS/n": 2,
+      "PASS/y": 21
+    },
+    "turn_left": {
+      "INCONCLUSIVE/n": 2,
+      "INCONCLUSIVE/u": 4,
+      "INCONCLUSIVE/y": 1,
+      "PASS/y": 31
+    },
+    "turn_right": {
+      "FAIL/y": 1,
+      "INCONCLUSIVE/n": 2,
+      "INCONCLUSIVE/u": 4,
+      "INCONCLUSIVE/y": 1,
+      "PASS/y": 30
+    },
+    "visible_3d_scene": {
+      "FAIL/n": 1,
+      "FAIL/u": 1,
+      "FAIL/y": 1,
+      "INCONCLUSIVE/n": 1,
+      "INCONCLUSIVE/u": 1,
+      "INCONCLUSIVE/y": 1,
+      "PASS/y": 32
+    },
+    "weapon_fires": {
+      "FAIL/n": 1,
+      "INCONCLUSIVE/n": 2,
+      "INCONCLUSIVE/u": 4,
+      "INCONCLUSIVE/y": 1,
+      "PASS/n": 1,
+      "PASS/y": 29
+    }
+  },
+  "controls": [
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.8001,
+        "right": 0,
+        "visualChangedRatio": 0.08984375
+      },
+      "slot": "001-A",
+      "visual_ratio": 0.08984375
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.7994999999999995,
+        "right": 0,
+        "visualChangedRatio": 0.02734375
+      },
+      "slot": "001-A",
+      "visual_ratio": 0.02734375
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.5865199999999997,
+        "visualChangedRatio": 0.69921875
+      },
+      "slot": "001-A",
+      "visual_ratio": 0.69921875
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.5865199999999997,
+        "visualChangedRatio": 0.205078125
+      },
+      "slot": "001-A",
+      "visual_ratio": 0.205078125
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.66675,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.69921875
+      },
+      "slot": "001-A",
+      "visual_ratio": 0.69921875
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6665000000000002,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.4889322916666667
+      },
+      "slot": "001-A",
+      "visual_ratio": 0.4889322916666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.7999999999999998,
+        "right": 0,
+        "visualChangedRatio": 0.17057291666666666
+      },
+      "slot": "002-B",
+      "visual_ratio": 0.17057291666666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.8,
+        "right": 0,
+        "visualChangedRatio": 0.08919270833333333
+      },
+      "slot": "002-B",
+      "visual_ratio": 0.08919270833333333
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "direction_pass": false,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.7999999999999998,
+        "visualChangedRatio": 0.9947916666666666
+      },
+      "slot": "002-B",
+      "visual_ratio": 0.9947916666666666
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "direction_pass": false,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.8,
+        "visualChangedRatio": 0.4166666666666667
+      },
+      "slot": "002-B",
+      "visual_ratio": 0.4166666666666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.667,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.5950520833333334
+      },
+      "slot": "002-B",
+      "visual_ratio": 0.5950520833333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.667,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.9661458333333334
+      },
+      "slot": "002-B",
+      "visual_ratio": 0.9661458333333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.8000999999999987,
+        "right": 9.992007221626409e-16,
+        "visualChangedRatio": 0.15104166666666666
+      },
+      "slot": "003-C",
+      "visual_ratio": 0.15104166666666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.7997999999999926,
+        "right": -5.440092820663267e-15,
+        "visualChangedRatio": 0.06575520833333333
+      },
+      "slot": "003-C",
+      "visual_ratio": 0.06575520833333333
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -6.827871601444713e-15,
+        "right": -0.8000999999999945,
+        "visualChangedRatio": 0.24153645833333334
+      },
+      "slot": "003-C",
+      "visual_ratio": 0.24153645833333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 4.9960036108132044e-15,
+        "right": 0.7997999999999961,
+        "visualChangedRatio": 0.240234375
+      },
+      "slot": "003-C",
+      "visual_ratio": 0.240234375
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6665000000000002,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.240234375
+      },
+      "slot": "003-C",
+      "visual_ratio": 0.240234375
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6667499999999993,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.4095052083333333
+      },
+      "slot": "003-C",
+      "visual_ratio": 0.4095052083333333
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.8000999999999996,
+        "right": 0,
+        "visualChangedRatio": 0.208984375
+      },
+      "slot": "004-D",
+      "visual_ratio": 0.208984375
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.30000000000000004,
+        "right": 0,
+        "visualChangedRatio": 0.061848958333333336
+      },
+      "slot": "004-D",
+      "visual_ratio": 0.061848958333333336
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "direction_pass": false,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.30000000000000004,
+        "right": -0.30000000000000004,
+        "visualChangedRatio": 0.23697916666666666
+      },
+      "slot": "004-D",
+      "visual_ratio": 0.23697916666666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.8004000000000002,
+        "visualChangedRatio": 0.5052083333333334
+      },
+      "slot": "004-D",
+      "visual_ratio": 0.5052083333333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6667500000000001,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.4192708333333333
+      },
+      "slot": "004-D",
+      "visual_ratio": 0.4192708333333333
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6665,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.5
+      },
+      "slot": "004-D",
+      "visual_ratio": 0.5
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.9333999999999998,
+        "right": 0,
+        "visualChangedRatio": 0.6015625
+      },
+      "slot": "005-B",
+      "visual_ratio": 0.6015625
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.9334,
+        "right": 0,
+        "visualChangedRatio": 0.06315104166666667
+      },
+      "slot": "005-B",
+      "visual_ratio": 0.06315104166666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.7467999999999999,
+        "visualChangedRatio": 0.3756510416666667
+      },
+      "slot": "005-B",
+      "visual_ratio": 0.3756510416666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.7467999999999999,
+        "visualChangedRatio": 0.11653645833333333
+      },
+      "slot": "005-B",
+      "visual_ratio": 0.11653645833333333
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6665003071795861,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.4361979166666667
+      },
+      "slot": "005-B",
+      "visual_ratio": 0.4361979166666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6665,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.5501302083333334
+      },
+      "slot": "005-B",
+      "visual_ratio": 0.5501302083333334
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.6400000000000006,
+        "right": 0,
+        "visualChangedRatio": 0.025390625
+      },
+      "slot": "007-A",
+      "visual_ratio": 0.025390625
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.6400000000000006,
+        "right": 0,
+        "visualChangedRatio": 0.018229166666666668
+      },
+      "slot": "007-A",
+      "visual_ratio": 0.018229166666666668
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.6400000000000006,
+        "visualChangedRatio": 0.10481770833333333
+      },
+      "slot": "007-A",
+      "visual_ratio": 0.10481770833333333
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.6400000000000006,
+        "visualChangedRatio": 0.09114583333333333
+      },
+      "slot": "007-A",
+      "visual_ratio": 0.09114583333333333
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.5950000000000003,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.2643229166666667
+      },
+      "slot": "007-A",
+      "visual_ratio": 0.2643229166666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.5600000000000003,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.16536458333333334
+      },
+      "slot": "007-A",
+      "visual_ratio": 0.16536458333333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.7998000000000118,
+        "right": 0,
+        "visualChangedRatio": 0.4108072916666667
+      },
+      "slot": "008-C",
+      "visual_ratio": 0.4108072916666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.8001000000000005,
+        "right": 0,
+        "visualChangedRatio": 0.23502604166666666
+      },
+      "slot": "008-C",
+      "visual_ratio": 0.23502604166666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.8001000000000023,
+        "visualChangedRatio": 0.5006510416666666
+      },
+      "slot": "008-C",
+      "visual_ratio": 0.5006510416666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.799800000000003,
+        "visualChangedRatio": 0.40625
+      },
+      "slot": "008-C",
+      "visual_ratio": 0.40625
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6665000000000003,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.548828125
+      },
+      "slot": "008-C",
+      "visual_ratio": 0.548828125
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6667500000000001,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.5045572916666666
+      },
+      "slot": "008-C",
+      "visual_ratio": 0.5045572916666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.7999999999999998,
+        "right": 0,
+        "visualChangedRatio": 0.09830729166666667
+      },
+      "slot": "010-A",
+      "visual_ratio": 0.09830729166666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.8,
+        "right": 0,
+        "visualChangedRatio": 0.0859375
+      },
+      "slot": "010-A",
+      "visual_ratio": 0.0859375
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.6699999999999999,
+        "visualChangedRatio": 0.16015625
+      },
+      "slot": "010-A",
+      "visual_ratio": 0.16015625
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.6699999999999999,
+        "visualChangedRatio": 0.9622395833333334
+      },
+      "slot": "010-A",
+      "visual_ratio": 0.9622395833333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6660000000000001,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.130859375
+      },
+      "slot": "010-A",
+      "visual_ratio": 0.130859375
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.667,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.5234375
+      },
+      "slot": "010-A",
+      "visual_ratio": 0.5234375
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.7997999999999998,
+        "right": 0,
+        "visualChangedRatio": 0.17838541666666666
+      },
+      "slot": "011-D",
+      "visual_ratio": 0.17838541666666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.7997999999999994,
+        "right": 0,
+        "visualChangedRatio": 0.10286458333333333
+      },
+      "slot": "011-D",
+      "visual_ratio": 0.10286458333333333
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.7997999999999998,
+        "visualChangedRatio": 0.376953125
+      },
+      "slot": "011-D",
+      "visual_ratio": 0.376953125
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.8001000000000005,
+        "visualChangedRatio": 0.94140625
+      },
+      "slot": "011-D",
+      "visual_ratio": 0.94140625
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.7998000000000001,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.6744791666666666
+      },
+      "slot": "011-D",
+      "visual_ratio": 0.6744791666666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.8004,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.939453125
+      },
+      "slot": "011-D",
+      "visual_ratio": 0.939453125
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.8000999999999996,
+        "right": 4.899199519988984e-17,
+        "visualChangedRatio": 0.06510416666666667
+      },
+      "slot": "013-D",
+      "visual_ratio": 0.06510416666666667
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.8000999999999994,
+        "right": -4.899199519988983e-17,
+        "visualChangedRatio": 0.032552083333333336
+      },
+      "slot": "013-D",
+      "visual_ratio": 0.032552083333333336
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 4.899199519988984e-17,
+        "right": -0.8000999999999996,
+        "visualChangedRatio": 0.9153645833333334
+      },
+      "slot": "013-D",
+      "visual_ratio": 0.9153645833333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -4.899199519988984e-17,
+        "right": 0.8000999999999996,
+        "visualChangedRatio": 0.3743489583333333
+      },
+      "slot": "013-D",
+      "visual_ratio": 0.3743489583333333
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6667500000000007,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.9303385416666666
+      },
+      "slot": "013-D",
+      "visual_ratio": 0.9303385416666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6665000000000002,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.6334635416666666
+      },
+      "slot": "013-D",
+      "visual_ratio": 0.6334635416666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.9330999999999996,
+        "right": 0,
+        "visualChangedRatio": 0.31640625
+      },
+      "slot": "014-C",
+      "visual_ratio": 0.31640625
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.29154999999999975,
+        "right": 0,
+        "visualChangedRatio": 0.014973958333333334
+      },
+      "slot": "014-C",
+      "visual_ratio": 0.014973958333333334
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "direction_pass": false,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.9330999999999987,
+        "visualChangedRatio": 0.4967447916666667
+      },
+      "slot": "014-C",
+      "visual_ratio": 0.4967447916666667
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "direction_pass": false,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.29119999999999924,
+        "visualChangedRatio": 0.318359375
+      },
+      "slot": "014-C",
+      "visual_ratio": 0.318359375
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.66675,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.833984375
+      },
+      "slot": "014-C",
+      "visual_ratio": 0.833984375
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.66675,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.5455729166666666
+      },
+      "slot": "014-C",
+      "visual_ratio": 0.5455729166666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.7997999999999998,
+        "right": 0,
+        "visualChangedRatio": 0.054036458333333336
+      },
+      "slot": "015-B",
+      "visual_ratio": 0.054036458333333336
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.7499999999999998,
+        "right": 0,
+        "visualChangedRatio": 0.018229166666666668
+      },
+      "slot": "015-B",
+      "visual_ratio": 0.018229166666666668
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.7503000000000029,
+        "visualChangedRatio": 0.0859375
+      },
+      "slot": "015-B",
+      "visual_ratio": 0.0859375
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.7503000000000011,
+        "visualChangedRatio": 0.10416666666666667
+      },
+      "slot": "015-B",
+      "visual_ratio": 0.10416666666666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.66675,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.13346354166666666
+      },
+      "slot": "015-B",
+      "visual_ratio": 0.13346354166666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.625,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.14778645833333334
+      },
+      "slot": "015-B",
+      "visual_ratio": 0.14778645833333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.6000000000000005,
+        "right": 0,
+        "visualChangedRatio": 0.047526041666666664
+      },
+      "slot": "017-A",
+      "visual_ratio": 0.047526041666666664
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.28000000000000025,
+        "right": 0,
+        "visualChangedRatio": 0.0032552083333333335
+      },
+      "slot": "017-A",
+      "visual_ratio": 0.0032552083333333335
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.28000000000000025,
+        "visualChangedRatio": 0.20052083333333334
+      },
+      "slot": "017-A",
+      "visual_ratio": 0.20052083333333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.6400000000000006,
+        "visualChangedRatio": 0.23177083333333334
+      },
+      "slot": "017-A",
+      "visual_ratio": 0.23177083333333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.5600000000000003,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.669921875
+      },
+      "slot": "017-A",
+      "visual_ratio": 0.669921875
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.5600000000000003,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.3704427083333333
+      },
+      "slot": "017-A",
+      "visual_ratio": 0.3704427083333333
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 1.3334999999999995,
+        "right": 0,
+        "visualChangedRatio": 0.064453125
+      },
+      "slot": "018-D",
+      "visual_ratio": 0.064453125
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.7494999999999996,
+        "right": 0,
+        "visualChangedRatio": 0.005859375
+      },
+      "slot": "018-D",
+      "visual_ratio": 0.005859375
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.7495000000000003,
+        "visualChangedRatio": 0.3548177083333333
+      },
+      "slot": "018-D",
+      "visual_ratio": 0.3548177083333333
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 1.3334999999999995,
+        "visualChangedRatio": 0.9850260416666666
+      },
+      "slot": "018-D",
+      "visual_ratio": 0.9850260416666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.3351451042849592,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.4583333333333333
+      },
+      "slot": "018-D",
+      "visual_ratio": 0.4583333333333333
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.3351451042849592,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.4498697916666667
+      },
+      "slot": "018-D",
+      "visual_ratio": 0.4498697916666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 1.066800000000001,
+        "right": 0,
+        "visualChangedRatio": 0.17643229166666666
+      },
+      "slot": "019-C",
+      "visual_ratio": 0.17643229166666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -1.0668000000000004,
+        "right": 0,
+        "visualChangedRatio": 0.060546875
+      },
+      "slot": "019-C",
+      "visual_ratio": 0.060546875
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "direction_pass": false,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 1.066800000000001,
+        "visualChangedRatio": 0.8470052083333334
+      },
+      "slot": "019-C",
+      "visual_ratio": 0.8470052083333334
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "direction_pass": false,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -1.0668000000000004,
+        "visualChangedRatio": 0.24739583333333334
+      },
+      "slot": "019-C",
+      "visual_ratio": 0.24739583333333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6665000000000002,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.3190104166666667
+      },
+      "slot": "019-C",
+      "visual_ratio": 0.3190104166666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6665000000000002,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.4817708333333333
+      },
+      "slot": "019-C",
+      "visual_ratio": 0.4817708333333333
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.8061017305513044,
+        "right": -1.4804884952424047e-06,
+        "visualChangedRatio": 0
+      },
+      "slot": "020-B",
+      "visual_ratio": 0
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.8061017305513047,
+        "right": 1.4804884952424047e-06,
+        "visualChangedRatio": 0.00390625
+      },
+      "slot": "020-B",
+      "visual_ratio": 0.00390625
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -1.4804884954089381e-06,
+        "right": -0.8061017305513045,
+        "visualChangedRatio": 0.0026041666666666665
+      },
+      "slot": "020-B",
+      "visual_ratio": 0.0026041666666666665
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 1.4804884950758712e-06,
+        "right": 0.8061017305513045,
+        "visualChangedRatio": 0.00390625
+      },
+      "slot": "020-B",
+      "visual_ratio": 0.00390625
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6665,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.059244791666666664
+      },
+      "slot": "020-B",
+      "visual_ratio": 0.059244791666666664
+    },
+    {
+      "automatic": "FAIL",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6665,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.0032552083333333335
+      },
+      "slot": "020-B",
+      "visual_ratio": 0.0032552083333333335
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.9330999999999996,
+        "right": 0,
+        "visualChangedRatio": 0.568359375
+      },
+      "slot": "021-B",
+      "visual_ratio": 0.568359375
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.9334499999999997,
+        "right": 0,
+        "visualChangedRatio": 0.14322916666666666
+      },
+      "slot": "021-B",
+      "visual_ratio": 0.14322916666666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.9330999999999989,
+        "visualChangedRatio": 0.494140625
+      },
+      "slot": "021-B",
+      "visual_ratio": 0.494140625
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.9334499999999992,
+        "visualChangedRatio": 0.9505208333333334
+      },
+      "slot": "021-B",
+      "visual_ratio": 0.9505208333333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.7467600000000001,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.640625
+      },
+      "slot": "021-B",
+      "visual_ratio": 0.640625
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.7464799999999996,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.8118489583333334
+      },
+      "slot": "021-B",
+      "visual_ratio": 0.8118489583333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.9331000000000014,
+        "right": 0,
+        "visualChangedRatio": 0.48828125
+      },
+      "slot": "022-C",
+      "visual_ratio": 0.48828125
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.9331000000000023,
+        "right": 0,
+        "visualChangedRatio": 0.060546875
+      },
+      "slot": "022-C",
+      "visual_ratio": 0.060546875
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "direction_pass": false,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.7467600000000036,
+        "visualChangedRatio": 0.296875
+      },
+      "slot": "022-C",
+      "visual_ratio": 0.296875
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "direction_pass": false,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.7467599999999983,
+        "visualChangedRatio": 0.60546875
+      },
+      "slot": "022-C",
+      "visual_ratio": 0.60546875
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.8001000000000001,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.724609375
+      },
+      "slot": "022-C",
+      "visual_ratio": 0.724609375
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.8000999999999995,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.3951822916666667
+      },
+      "slot": "022-C",
+      "visual_ratio": 0.3951822916666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.7997999999999998,
+        "right": 0,
+        "visualChangedRatio": 0.2747395833333333
+      },
+      "slot": "023-A",
+      "visual_ratio": 0.2747395833333333
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.7499999999999996,
+        "right": 0,
+        "visualChangedRatio": 0.044270833333333336
+      },
+      "slot": "023-A",
+      "visual_ratio": 0.044270833333333336
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.7500000000000018,
+        "visualChangedRatio": 0.28125
+      },
+      "slot": "023-A",
+      "visual_ratio": 0.28125
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.799800000000003,
+        "visualChangedRatio": 0.1640625
+      },
+      "slot": "023-A",
+      "visual_ratio": 0.1640625
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6667500000000024,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.24283854166666666
+      },
+      "slot": "023-A",
+      "visual_ratio": 0.24283854166666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6665000000000003,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.22916666666666666
+      },
+      "slot": "023-A",
+      "visual_ratio": 0.22916666666666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.9330999999999987,
+        "right": 0,
+        "visualChangedRatio": 0.05078125
+      },
+      "slot": "024-D",
+      "visual_ratio": 0.05078125
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.9334499999999994,
+        "right": 0,
+        "visualChangedRatio": 0.009114583333333334
+      },
+      "slot": "024-D",
+      "visual_ratio": 0.009114583333333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.7467599999999983,
+        "visualChangedRatio": 0.17838541666666666
+      },
+      "slot": "024-D",
+      "visual_ratio": 0.17838541666666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.7467599999999983,
+        "visualChangedRatio": 0.14583333333333334
+      },
+      "slot": "024-D",
+      "visual_ratio": 0.14583333333333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6665000000000002,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.5286458333333334
+      },
+      "slot": "024-D",
+      "visual_ratio": 0.5286458333333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.66675,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.3248697916666667
+      },
+      "slot": "024-D",
+      "visual_ratio": 0.3248697916666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.7997999999999998,
+        "right": 0,
+        "visualChangedRatio": 0.042317708333333336
+      },
+      "slot": "025-C",
+      "visual_ratio": 0.042317708333333336
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.8001,
+        "right": 0,
+        "visualChangedRatio": 0.004557291666666667
+      },
+      "slot": "025-C",
+      "visual_ratio": 0.004557291666666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.8001000000000023,
+        "visualChangedRatio": 0.087890625
+      },
+      "slot": "025-C",
+      "visual_ratio": 0.087890625
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.8001000000000005,
+        "visualChangedRatio": 0.0859375
+      },
+      "slot": "025-C",
+      "visual_ratio": 0.0859375
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6664999999999994,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.14713541666666666
+      },
+      "slot": "025-C",
+      "visual_ratio": 0.14713541666666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6667500000000004,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.08138020833333333
+      },
+      "slot": "025-C",
+      "visual_ratio": 0.08138020833333333
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.7997999999999994,
+        "right": 0,
+        "visualChangedRatio": 0.20768229166666666
+      },
+      "slot": "027-D",
+      "visual_ratio": 0.20768229166666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.7997999999999998,
+        "right": 0,
+        "visualChangedRatio": 0.11979166666666667
+      },
+      "slot": "027-D",
+      "visual_ratio": 0.11979166666666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.8000999999999996,
+        "visualChangedRatio": 0.10221354166666667
+      },
+      "slot": "027-D",
+      "visual_ratio": 0.10221354166666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.8001,
+        "visualChangedRatio": 0.052083333333333336
+      },
+      "slot": "027-D",
+      "visual_ratio": 0.052083333333333336
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.66675,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.20052083333333334
+      },
+      "slot": "027-D",
+      "visual_ratio": 0.20052083333333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6665,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.3033854166666667
+      },
+      "slot": "027-D",
+      "visual_ratio": 0.3033854166666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.7997999999999998,
+        "right": 0,
+        "visualChangedRatio": 0.24609375
+      },
+      "slot": "028-A",
+      "visual_ratio": 0.24609375
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.8001,
+        "right": 0,
+        "visualChangedRatio": 0.17903645833333334
+      },
+      "slot": "028-A",
+      "visual_ratio": 0.17903645833333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.5333999999999985,
+        "visualChangedRatio": 0.2975260416666667
+      },
+      "slot": "028-A",
+      "visual_ratio": 0.2975260416666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.5333999999999981,
+        "visualChangedRatio": 0.755859375
+      },
+      "slot": "028-A",
+      "visual_ratio": 0.755859375
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.66625,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.3665364583333333
+      },
+      "slot": "028-A",
+      "visual_ratio": 0.3665364583333333
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6665000000000002,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.953125
+      },
+      "slot": "028-A",
+      "visual_ratio": 0.953125
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.8000999999999996,
+        "right": 4.899199519988984e-17,
+        "visualChangedRatio": 0.14192708333333334
+      },
+      "slot": "029-D",
+      "visual_ratio": 0.14192708333333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.8000999999999996,
+        "right": -4.899199519988984e-17,
+        "visualChangedRatio": 0.061197916666666664
+      },
+      "slot": "029-D",
+      "visual_ratio": 0.061197916666666664
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "direction_pass": false,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -3.2661330133259836e-17,
+        "right": 0.5333999999999988,
+        "visualChangedRatio": 0.26171875
+      },
+      "slot": "029-D",
+      "visual_ratio": 0.26171875
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "direction_pass": false,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 3.266133013325982e-17,
+        "right": -0.5333999999999985,
+        "visualChangedRatio": 0.22005208333333334
+      },
+      "slot": "029-D",
+      "visual_ratio": 0.22005208333333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.666750000000001,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.24283854166666666
+      },
+      "slot": "029-D",
+      "visual_ratio": 0.24283854166666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6665000000000002,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.6764322916666666
+      },
+      "slot": "029-D",
+      "visual_ratio": 0.6764322916666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.8000999999999996,
+        "right": 0,
+        "visualChangedRatio": 0.55078125
+      },
+      "slot": "031-B",
+      "visual_ratio": 0.55078125
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.8000999999999996,
+        "right": 0,
+        "visualChangedRatio": 0.16471354166666666
+      },
+      "slot": "031-B",
+      "visual_ratio": 0.16471354166666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.6664999999999994,
+        "visualChangedRatio": 0.6783854166666666
+      },
+      "slot": "031-B",
+      "visual_ratio": 0.6783854166666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.6664999999999992,
+        "visualChangedRatio": 0.716796875
+      },
+      "slot": "031-B",
+      "visual_ratio": 0.716796875
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.66675,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.73828125
+      },
+      "slot": "031-B",
+      "visual_ratio": 0.73828125
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6667499999999994,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.6145833333333334
+      },
+      "slot": "031-B",
+      "visual_ratio": 0.6145833333333334
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_forward",
+      "direction_pass": false,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0
+      },
+      "slot": "032-C",
+      "visual_ratio": 0
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "direction_pass": false,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0
+      },
+      "slot": "032-C",
+      "visual_ratio": 0
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "direction_pass": false,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0
+      },
+      "slot": "032-C",
+      "visual_ratio": 0
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "direction_pass": false,
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0
+      },
+      "slot": "032-C",
+      "visual_ratio": 0
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6665000000000003,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.5885416666666666
+      },
+      "slot": "032-C",
+      "visual_ratio": 0.5885416666666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6667500000000001,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.4173177083333333
+      },
+      "slot": "032-C",
+      "visual_ratio": 0.4173177083333333
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_forward",
+      "direction_pass": false,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.009765625
+      },
+      "slot": "034-C",
+      "visual_ratio": 0.009765625
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "direction_pass": false,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.007161458333333333
+      },
+      "slot": "034-C",
+      "visual_ratio": 0.007161458333333333
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "direction_pass": false,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.007161458333333333
+      },
+      "slot": "034-C",
+      "visual_ratio": 0.007161458333333333
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "direction_pass": false,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.009765625
+      },
+      "slot": "034-C",
+      "visual_ratio": 0.009765625
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6665000000000002,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.8092447916666666
+      },
+      "slot": "034-C",
+      "visual_ratio": 0.8092447916666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6665,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.48828125
+      },
+      "slot": "034-C",
+      "visual_ratio": 0.48828125
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.9331000000000031,
+        "right": 0,
+        "visualChangedRatio": 0.15690104166666666
+      },
+      "slot": "036-B",
+      "visual_ratio": 0.15690104166666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.9331000000000031,
+        "right": 0,
+        "visualChangedRatio": 0.044921875
+      },
+      "slot": "036-B",
+      "visual_ratio": 0.044921875
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.9334500000000023,
+        "visualChangedRatio": 0.24088541666666666
+      },
+      "slot": "036-B",
+      "visual_ratio": 0.24088541666666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.9331000000000031,
+        "visualChangedRatio": 0.302734375
+      },
+      "slot": "036-B",
+      "visual_ratio": 0.302734375
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.7467600000000001,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.3151041666666667
+      },
+      "slot": "036-B",
+      "visual_ratio": 0.3151041666666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.7467600000000001,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.5442708333333334
+      },
+      "slot": "036-B",
+      "visual_ratio": 0.5442708333333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.7997999999999998,
+        "right": 0,
+        "visualChangedRatio": 0.09309895833333333
+      },
+      "slot": "038-D",
+      "visual_ratio": 0.09309895833333333
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.24990000000000046,
+        "right": 0,
+        "visualChangedRatio": 0.0234375
+      },
+      "slot": "038-D",
+      "visual_ratio": 0.0234375
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.24975000000000014,
+        "visualChangedRatio": 0.20442708333333334
+      },
+      "slot": "038-D",
+      "visual_ratio": 0.20442708333333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.6667500000000004,
+        "visualChangedRatio": 0.2701822916666667
+      },
+      "slot": "038-D",
+      "visual_ratio": 0.2701822916666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6667500000000051,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.8138020833333334
+      },
+      "slot": "038-D",
+      "visual_ratio": 0.8138020833333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6667500000000001,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.5891927083333334
+      },
+      "slot": "038-D",
+      "visual_ratio": 0.5891927083333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.7999999999999972,
+        "right": 0,
+        "visualChangedRatio": 0.040364583333333336
+      },
+      "slot": "039-C",
+      "visual_ratio": 0.040364583333333336
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.7999999999999985,
+        "right": 0,
+        "visualChangedRatio": 0.083984375
+      },
+      "slot": "039-C",
+      "visual_ratio": 0.083984375
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.7999999999999985,
+        "visualChangedRatio": 0.326171875
+      },
+      "slot": "039-C",
+      "visual_ratio": 0.326171875
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.7999999999999972,
+        "visualChangedRatio": 0.9700520833333334
+      },
+      "slot": "039-C",
+      "visual_ratio": 0.9700520833333334
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6400000000000008,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.58203125
+      },
+      "slot": "039-C",
+      "visual_ratio": 0.58203125
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.64,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.9733072916666666
+      },
+      "slot": "039-C",
+      "visual_ratio": 0.9733072916666666
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.7199999999999989,
+        "right": 0,
+        "visualChangedRatio": 0.15234375
+      },
+      "slot": "040-A",
+      "visual_ratio": 0.15234375
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.7199999999999989,
+        "right": 0,
+        "visualChangedRatio": 0.08203125
+      },
+      "slot": "040-A",
+      "visual_ratio": 0.08203125
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.6080000000000041,
+        "visualChangedRatio": 0.2623697916666667
+      },
+      "slot": "040-A",
+      "visual_ratio": 0.2623697916666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.6080000000000041,
+        "visualChangedRatio": 0.23828125
+      },
+      "slot": "040-A",
+      "visual_ratio": 0.23828125
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_left",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": -0.6399520095980802,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.3971354166666667
+      },
+      "slot": "040-A",
+      "visual_ratio": 0.3971354166666667
+    },
+    {
+      "automatic": "PASS",
+      "check": "turn_right",
+      "direction_pass": true,
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.639712057588482,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.515625
+      },
+      "slot": "040-A",
+      "visual_ratio": 0.515625
+    }
+  ],
+  "disagreements": [
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.7994999999999995,
+        "right": 0,
+        "visualChangedRatio": 0.02734375
+      },
+      "slot": "001-A"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.7999999999999998,
+        "visualChangedRatio": 0.9947916666666666
+      },
+      "slot": "002-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.8,
+        "visualChangedRatio": 0.4166666666666667
+      },
+      "slot": "002-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.8004000000000002,
+        "visualChangedRatio": 0.5052083333333334
+      },
+      "slot": "004-D"
+    },
+    {
+      "automatic": "PASS",
+      "check": "runtime_clean",
+      "human": "n",
+      "metrics": {
+        "pageErrors": []
+      },
+      "slot": "005-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.9333999999999998,
+        "right": 0,
+        "visualChangedRatio": 0.6015625
+      },
+      "slot": "005-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.9334,
+        "right": 0,
+        "visualChangedRatio": 0.06315104166666667
+      },
+      "slot": "005-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.7467999999999999,
+        "visualChangedRatio": 0.3756510416666667
+      },
+      "slot": "005-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.7467999999999999,
+        "visualChangedRatio": 0.11653645833333333
+      },
+      "slot": "005-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_forward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.6400000000000006,
+        "right": 0,
+        "visualChangedRatio": 0.025390625
+      },
+      "slot": "007-A"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.6400000000000006,
+        "right": 0,
+        "visualChangedRatio": 0.018229166666666668
+      },
+      "slot": "007-A"
+    },
+    {
+      "automatic": "PASS",
+      "check": "browser_loads",
+      "human": "n",
+      "metrics": {},
+      "slot": "009-C"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.8000999999999994,
+        "right": -4.899199519988983e-17,
+        "visualChangedRatio": 0.032552083333333336
+      },
+      "slot": "013-D"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.29154999999999975,
+        "right": 0,
+        "visualChangedRatio": 0.014973958333333334
+      },
+      "slot": "014-C"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.7499999999999998,
+        "right": 0,
+        "visualChangedRatio": 0.018229166666666668
+      },
+      "slot": "015-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "browser_loads",
+      "human": "n",
+      "metrics": {},
+      "slot": "016-A"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.28000000000000025,
+        "right": 0,
+        "visualChangedRatio": 0.0032552083333333335
+      },
+      "slot": "017-A"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.7494999999999996,
+        "right": 0,
+        "visualChangedRatio": 0.005859375
+      },
+      "slot": "018-D"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "visible_3d_scene",
+      "human": "y",
+      "metrics": {
+        "edgeRatio": 0.00997340425531915,
+        "nonDarkRatio": 0.9817708333333334,
+        "paletteBins": 8
+      },
+      "slot": "020-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_forward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.8061017305513044,
+        "right": -1.4804884952424047e-06,
+        "visualChangedRatio": 0
+      },
+      "slot": "020-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.8061017305513047,
+        "right": 1.4804884952424047e-06,
+        "visualChangedRatio": 0.00390625
+      },
+      "slot": "020-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -1.4804884954089381e-06,
+        "right": -0.8061017305513045,
+        "visualChangedRatio": 0.0026041666666666665
+      },
+      "slot": "020-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 1.4804884950758712e-06,
+        "right": 0.8061017305513045,
+        "visualChangedRatio": 0.00390625
+      },
+      "slot": "020-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "turn_right",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6665,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.0032552083333333335
+      },
+      "slot": "020-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "weapon_fires",
+      "human": "n",
+      "metrics": {
+        "after": {
+          "ammo": 21,
+          "enemiesAlive": 5,
+          "hits": 0,
+          "shotsFired": 9
+        },
+        "before": {
+          "ammo": 29,
+          "enemiesAlive": 5,
+          "hits": 0,
+          "shotsFired": 1
+        }
+      },
+      "slot": "020-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.9334499999999994,
+        "right": 0,
+        "visualChangedRatio": 0.009114583333333334
+      },
+      "slot": "024-D"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.8001,
+        "right": 0,
+        "visualChangedRatio": 0.004557291666666667
+      },
+      "slot": "025-C"
+    },
+    {
+      "automatic": "PASS",
+      "check": "runtime_clean",
+      "human": "n",
+      "metrics": {
+        "pageErrors": []
+      },
+      "slot": "029-D"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -3.2661330133259836e-17,
+        "right": 0.5333999999999988,
+        "visualChangedRatio": 0.26171875
+      },
+      "slot": "029-D"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 3.266133013325982e-17,
+        "right": -0.5333999999999985,
+        "visualChangedRatio": 0.22005208333333334
+      },
+      "slot": "029-D"
+    },
+    {
+      "automatic": "PASS",
+      "check": "hud_unobstructed",
+      "human": "n",
+      "metrics": {
+        "combined": 0.03253472222222222,
+        "hud": 0.015173611111111112,
+        "minimap": 0.017361111111111112
+      },
+      "slot": "029-D"
+    },
+    {
+      "automatic": "PASS",
+      "check": "interactive_game_starts",
+      "human": "n",
+      "metrics": {
+        "state": "playing"
+      },
+      "slot": "030-A"
+    },
+    {
+      "automatic": "PASS",
+      "check": "runtime_clean",
+      "human": "n",
+      "metrics": {
+        "pageErrors": []
+      },
+      "slot": "032-C"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_forward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.009765625
+      },
+      "slot": "034-C"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.007161458333333333
+      },
+      "slot": "034-C"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.007161458333333333
+      },
+      "slot": "034-C"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.009765625
+      },
+      "slot": "034-C"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "enemy_can_be_defeated",
+      "human": "y",
+      "metrics": {
+        "after": {
+          "ammo": 25,
+          "enemiesAlive": 5,
+          "hits": 5,
+          "shotsFired": 5
+        },
+        "before": {
+          "ammo": 30,
+          "enemiesAlive": 5,
+          "hits": 0,
+          "shotsFired": 0
+        },
+        "state": "defeat"
+      },
+      "slot": "036-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "interactive_game_starts",
+      "human": "n",
+      "metrics": {
+        "state": "playing"
+      },
+      "slot": "037-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.24990000000000046,
+        "right": 0,
+        "visualChangedRatio": 0.0234375
+      },
+      "slot": "038-D"
+    }
+  ],
+  "frozen_sha": "4aa67587215c5d31f8136211a09a1a2d1030e3e3",
+  "games": [
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "001-A",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "002-B",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "003-C",
+      "verdict": "PASS"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "004-D",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "n",
+      "slot": "005-B",
+      "verdict": "PASS"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "007-A",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "008-C",
+      "verdict": "PASS"
+    },
+    {
+      "console_errors": 0,
+      "contract": "FAIL",
+      "playable": "n",
+      "slot": "009-C",
+      "verdict": "CONTRACT_FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "010-A",
+      "verdict": "PASS"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "011-D",
+      "verdict": "PASS"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "n",
+      "slot": "012-B",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "013-D",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "014-C",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "015-B",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "n",
+      "slot": "016-A",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "017-A",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "018-D",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "019-C",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "n",
+      "slot": "020-B",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "n",
+      "slot": "021-B",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "n",
+      "slot": "022-C",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "023-A",
+      "verdict": "PASS"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "024-D",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "025-C",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "n",
+      "slot": "026-B",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "027-D",
+      "verdict": "PASS"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "028-A",
+      "verdict": "PASS"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "029-D",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "n",
+      "slot": "030-A",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "031-B",
+      "verdict": "PASS"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "n",
+      "slot": "032-C",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "NOT_EVALUATED",
+      "playable": "n",
+      "slot": "033-A",
+      "verdict": "INCONCLUSIVE"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "n",
+      "slot": "034-C",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "036-B",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "n",
+      "slot": "037-B",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "038-D",
+      "verdict": "FAIL"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "039-C",
+      "verdict": "PASS"
+    },
+    {
+      "console_errors": 0,
+      "contract": "PASS",
+      "playable": "y",
+      "slot": "040-A",
+      "verdict": "PASS"
+    }
+  ],
+  "review_sha256": "215abe46e6b77e62d34756b2daf0e492d50e5a33b41adce93c5d72f3a8e81f25",
+  "synthetic_predicate_tests": {
+    "emptyOverlay": {
+      "fractions": {
+        "combined": 0,
+        "hud": 0,
+        "minimap": 0
+      },
+      "known": true,
+      "pass": true
+    },
+    "negativeCountersAccepted": true,
+    "syntheticStripes": {
+      "edgeRatio": 1,
+      "nonDarkRatio": 1,
+      "paletteBins": 6
+    },
+    "translationWithRotation": {
+      "metrics": {
+        "deltaAngle": 1,
+        "forward": 0.5,
+        "right": 0
+      },
+      "pass": true
+    },
+    "unrelatedBrightnessChange": 1
+  },
+  "threshold_sensitivity": [
+    {
+      "additional_overall_pass_slots": [],
+      "agree": 157,
+      "changed": [],
+      "comparable": 186,
+      "hypothetical_overall_pass": 11,
+      "threshold": 0.035
+    },
+    {
+      "additional_overall_pass_slots": [
+        "013-D"
+      ],
+      "agree": 158,
+      "changed": [
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "013-D"
+        }
+      ],
+      "comparable": 186,
+      "hypothetical_overall_pass": 12,
+      "threshold": 0.03
+    },
+    {
+      "additional_overall_pass_slots": [
+        "001-A",
+        "013-D"
+      ],
+      "agree": 160,
+      "changed": [
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "001-A"
+        },
+        {
+          "check": "move_forward",
+          "human": "y",
+          "slot": "007-A"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "013-D"
+        }
+      ],
+      "comparable": 186,
+      "hypothetical_overall_pass": 13,
+      "threshold": 0.025
+    },
+    {
+      "additional_overall_pass_slots": [
+        "001-A",
+        "013-D",
+        "038-D"
+      ],
+      "agree": 161,
+      "changed": [
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "001-A"
+        },
+        {
+          "check": "move_forward",
+          "human": "y",
+          "slot": "007-A"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "013-D"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "038-D"
+        }
+      ],
+      "comparable": 186,
+      "hypothetical_overall_pass": 14,
+      "threshold": 0.02
+    },
+    {
+      "additional_overall_pass_slots": [
+        "001-A",
+        "007-A",
+        "013-D",
+        "038-D"
+      ],
+      "agree": 164,
+      "changed": [
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "001-A"
+        },
+        {
+          "check": "move_forward",
+          "human": "y",
+          "slot": "007-A"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "007-A"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "013-D"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "014-C"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "015-B"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "038-D"
+        }
+      ],
+      "comparable": 186,
+      "hypothetical_overall_pass": 15,
+      "threshold": 0.01
+    },
+    {
+      "additional_overall_pass_slots": [
+        "001-A",
+        "007-A",
+        "013-D",
+        "018-D",
+        "024-D",
+        "038-D"
+      ],
+      "agree": 166,
+      "changed": [
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "001-A"
+        },
+        {
+          "check": "move_forward",
+          "human": "y",
+          "slot": "007-A"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "007-A"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "013-D"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "014-C"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "015-B"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "018-D"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "024-D"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "038-D"
+        }
+      ],
+      "comparable": 186,
+      "hypothetical_overall_pass": 17,
+      "threshold": 0.005
+    },
+    {
+      "additional_overall_pass_slots": [
+        "001-A",
+        "007-A",
+        "013-D",
+        "017-A",
+        "018-D",
+        "024-D",
+        "025-C",
+        "038-D"
+      ],
+      "agree": 173,
+      "changed": [
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "001-A"
+        },
+        {
+          "check": "move_forward",
+          "human": "y",
+          "slot": "007-A"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "007-A"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "013-D"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "014-C"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "015-B"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "017-A"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "018-D"
+        },
+        {
+          "check": "move_forward",
+          "human": "y",
+          "slot": "020-B"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "020-B"
+        },
+        {
+          "check": "strafe_left",
+          "human": "y",
+          "slot": "020-B"
+        },
+        {
+          "check": "strafe_right",
+          "human": "y",
+          "slot": "020-B"
+        },
+        {
+          "check": "turn_right",
+          "human": "y",
+          "slot": "020-B"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "024-D"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "025-C"
+        },
+        {
+          "check": "move_backward",
+          "human": "y",
+          "slot": "038-D"
+        }
+      ],
+      "comparable": 186,
+      "hypothetical_overall_pass": 19,
+      "threshold": 0
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "createdAt": "2026-11-23T10:34:43.945Z",
+  "experiment": "doom-v0.2.2-40-run-harness-v2",
+  "globalAgentBudgetMinutes": 90,
+  "launcherSha256": "9ee9f1a01718d9272d2f5ea8ed15df50d795486bfe0334597d9a88d1cd10fe59",
+  "model": {
+    "context": 65536,
+    "id": "unsloth/Qwen3.6-35B-A3B-GGUF",
+    "provider": "unsloth",
+    "quant": "UD-Q4_K_XL",
+    "thinking": "off"
+  },
+  "note": "Unsloth Desktop version not available from /v1/models; record separately if desired. Runs are untrusted executable code; verifier needs OS isolation.",
+  "order": [
+    {
+      "architecture": "A",
+      "key": "001-A",
+      "slot": 1
+    },
+    {
+      "architecture": "B",
+      "key": "002-B",
+      "slot": 2
+    },
+    {
+      "architecture": "C",
+      "key": "003-C",
+      "slot": 3
+    },
+    {
+      "architecture": "D",
+      "key": "004-D",
+      "slot": 4
+    },
+    {
+      "architecture": "B",
+      "key": "005-B",
+      "slot": 5
+    },
+    {
+      "architecture": "D",
+      "key": "006-D",
+      "slot": 6
+    },
+    {
+      "architecture": "A",
+      "key": "007-A",
+      "slot": 7
+    },
+    {
+      "architecture": "C",
+      "key": "008-C",
+      "slot": 8
+    },
+    {
+      "architecture": "C",
+      "key": "009-C",
+      "slot": 9
+    },
+    {
+      "architecture": "A",
+      "key": "010-A",
+      "slot": 10
+    },
+    {
+      "architecture": "D",
+      "key": "011-D",
+      "slot": 11
+    },
+    {
+      "architecture": "B",
+      "key": "012-B",
+      "slot": 12
+    },
+    {
+      "architecture": "D",
+      "key": "013-D",
+      "slot": 13
+    },
+    {
+      "architecture": "C",
+      "key": "014-C",
+      "slot": 14
+    },
+    {
+      "architecture": "B",
+      "key": "015-B",
+      "slot": 15
+    },
+    {
+      "architecture": "A",
+      "key": "016-A",
+      "slot": 16
+    },
+    {
+      "architecture": "A",
+      "key": "017-A",
+      "slot": 17
+    },
+    {
+      "architecture": "D",
+      "key": "018-D",
+      "slot": 18
+    },
+    {
+      "architecture": "C",
+      "key": "019-C",
+      "slot": 19
+    },
+    {
+      "architecture": "B",
+      "key": "020-B",
+      "slot": 20
+    },
+    {
+      "architecture": "B",
+      "key": "021-B",
+      "slot": 21
+    },
+    {
+      "architecture": "C",
+      "key": "022-C",
+      "slot": 22
+    },
+    {
+      "architecture": "A",
+      "key": "023-A",
+      "slot": 23
+    },
+    {
+      "architecture": "D",
+      "key": "024-D",
+      "slot": 24
+    },
+    {
+      "architecture": "C",
+      "key": "025-C",
+      "slot": 25
+    },
+    {
+      "architecture": "B",
+      "key": "026-B",
+      "slot": 26
+    },
+    {
+      "architecture": "D",
+      "key": "027-D",
+      "slot": 27
+    },
+    {
+      "architecture": "A",
+      "key": "028-A",
+      "slot": 28
+    },
+    {
+      "architecture": "D",
+      "key": "029-D",
+      "slot": 29
+    },
+    {
+      "architecture": "A",
+      "key": "030-A",
+      "slot": 30
+    },
+    {
+      "architecture": "B",
+      "key": "031-B",
+      "slot": 31
+    },
+    {
+      "architecture": "C",
+      "key": "032-C",
+      "slot": 32
+    },
+    {
+      "architecture": "A",
+      "key": "033-A",
+      "slot": 33
+    },
+    {
+      "architecture": "C",
+      "key": "034-C",
+      "slot": 34
+    },
+    {
+      "architecture": "D",
+      "key": "035-D",
+      "slot": 35
+    },
+    {
+      "architecture": "B",
+      "key": "036-B",
+      "slot": 36
+    },
+    {
+      "architecture": "B",
+      "key": "037-B",
+      "slot": 37
+    },
+    {
+      "architecture": "D",
+      "key": "038-D",
+      "slot": 38
+    },
+    {
+      "architecture": "C",
+      "key": "039-C",
+      "slot": 39
+    },
+    {
+      "architecture": "A",
+      "key": "040-A",
+      "slot": 40
+    }
+  ],
+  "repo": {
+    "hashes": {
+      "scripts/diagnostic-outcome.mjs": "169820c13c913187ce87a9802ee298278fad7b34b612e1f59cffa7f9c6123f9d",
+      "scripts/evaluate-marathon-run.mjs": "3e1a0919383e4470beb947dd9029ede43d814618f23673e4cf1cc9dc38a09a41",
+      "scripts/run-baseline-a.mjs": "4178b66c199c027531f535fb77f944ec7c188b643819b802a3225d02e5439e47",
+      "scripts/run-baseline-b.mjs": "753a19ea58d2ae685f4203380d26de98c639a27b831289fb77d30318a87e331b",
+      "scripts/run-baseline-c.mjs": "f1bb32cecdf84866fb48132aa35b028b433044e719f94d434efb9437cfadbcb8",
+      "scripts/run-baseline-d.mjs": "0ad0908c6289b8f59a34cab7fe3fd2488f8179b6bb82d470c2df0bb1d877398b",
+      "scripts/run-managed-diagnostic.mjs": "60693bba12220e207faa562d0f602309519f7489711cba7144b28f9f4825e223",
+      "verifier-v02/tasks/doom/greenfield/marathon-prompt-v02.txt": "6a290259e8ab3346df7cddf99bb687c5da5b644b270baf9d6ab99627113c6a78",
+      "verifier-v02/verifier/browser-game/verify-v02.mjs": "3ce770ffe1abd48e539da42bf965f86450da5830c5fe95919d4b1d7721c7da8d"
+    },
+    "promptSha256": "eaba7d503174b09323eae9e36847c3269aeaa635a56698f5a3473d4bd92a083d",
+    "sha": "4aa67587215c5d31f8136211a09a1a2d1030e3e3"
+  },
+  "runtime": {
+    "node": "v26.8.1",
+    "pi": "1.6.0"
+  },
+  "schemaVersion": 2,
+  "startupPreflight": "model loaded, quant/context matched before EACH new run",
+  "supersedesExploratory": "marathon-v022",
+  "verifierVersion": "0.2.3"
+}

@@ -1,0 +1,171 @@
+{
+  "by_architecture": {
+    "A": {
+      "agent_minutes_per_pass": 18.44,
+      "mean_agent_minutes": 7.376,
+      "total_agent_minutes": 73.762,
+      "trials": 10,
+      "verified_pass": 4
+    },
+    "B": {
+      "agent_minutes_per_pass": 49.807,
+      "mean_agent_minutes": 9.961,
+      "total_agent_minutes": 99.614,
+      "trials": 10,
+      "verified_pass": 2
+    },
+    "C": {
+      "agent_minutes_per_pass": 120.492,
+      "mean_agent_minutes": 36.148,
+      "total_agent_minutes": 361.476,
+      "trials": 10,
+      "verified_pass": 3
+    },
+    "D": {
+      "agent_minutes_per_pass": 178.396,
+      "mean_agent_minutes": 35.679,
+      "total_agent_minutes": 356.793,
+      "trials": 10,
+      "verified_pass": 2
+    }
+  },
+  "d_attribution": {
+    "all_trials": 10,
+    "completed_repair_transitions": 7,
+    "completed_repairs": 7,
+    "converted_slots": [
+      "011-D",
+      "027-D"
+    ],
+    "converted_to_verified_pass": 2,
+    "diagnostic_rounds": 15,
+    "final_matching_last_diagnostic_sha": 7,
+    "final_with_diagnostic": 8,
+    "first_diagnostic_failures_by_requirement": {
+      "move_backward": 4,
+      "move_forward": 1,
+      "strafe_left": 6,
+      "strafe_right": 6
+    },
+    "fixed_requirement_transitions": 12,
+    "initial_diagnostics": 8,
+    "initial_pass": 0,
+    "regressed_requirement_transitions": 2,
+    "repair_invocations": 10,
+    "timed_out_repairs": 3
+  },
+  "experiment": "doom-v0.2.2-40-run-harness-v2",
+  "frozen_repo_sha": "4aa67587215c5d31f8136211a09a1a2d1030e3e3",
+  "global_budget_minutes": 90,
+  "marathon_summary": {
+    "agent_finished": 0,
+    "agent_interrupted": 0,
+    "artifact_pass_runner_incomplete": 0,
+    "end_to_end_pass": 11,
+    "evaluated": 40,
+    "evaluation_error": 0,
+    "needs_review": 0,
+    "pending": 0,
+    "running": 0,
+    "verified_nonpass": 29,
+    "verified_pass": 11
+  },
+  "model": {
+    "context": 65536,
+    "id": "unsloth/Qwen3.6-35B-A3B-GGUF",
+    "provider": "unsloth",
+    "quant": "UD-Q4_K_XL",
+    "thinking": "off"
+  },
+  "prompt_sha256": "eaba7d503174b09323eae9e36847c3269aeaa635a56698f5a3473d4bd92a083d",
+  "source_file_count": 79,
+  "transitions": [
+    {
+      "fixed": [
+        "strafe_left",
+        "strafe_right"
+      ],
+      "from": 0,
+      "pass_after": 13,
+      "pass_before": 12,
+      "regressed": [
+        "move_forward"
+      ],
+      "slot": "004-D",
+      "to": 1
+    },
+    {
+      "fixed": [
+        "move_forward"
+      ],
+      "from": 1,
+      "pass_after": 13,
+      "pass_before": 13,
+      "regressed": [
+        "strafe_left"
+      ],
+      "slot": "004-D",
+      "to": 2
+    },
+    {
+      "fixed": [
+        "strafe_left",
+        "strafe_right"
+      ],
+      "from": 0,
+      "pass_after": 14,
+      "pass_before": 12,
+      "regressed": [],
+      "slot": "011-D",
+      "to": 1
+    },
+    {
+      "fixed": [
+        "strafe_left",
+        "strafe_right"
+      ],
+      "from": 0,
+      "pass_after": 13,
+      "pass_before": 11,
+      "regressed": [],
+      "slot": "013-D",
+      "to": 1
+    },
+    {
+      "fixed": [
+        "move_forward"
+      ],
+      "from": 0,
+      "pass_after": 11,
+      "pass_before": 10,
+      "regressed": [],
+      "slot": "024-D",
+      "to": 1
+    },
+    {
+      "fixed": [
+        "strafe_left",
+        "strafe_right"
+      ],
+      "from": 1,
+      "pass_after": 13,
+      "pass_before": 11,
+      "regressed": [],
+      "slot": "024-D",
+      "to": 2
+    },
+    {
+      "fixed": [
+        "strafe_left",
+        "strafe_right"
+      ],
+      "from": 0,
+      "pass_after": 14,
+      "pass_before": 12,
+      "regressed": [],
+      "slot": "027-D",
+      "to": 1
+    }
+  ],
+  "verifier_version": "0.2.3"
+}

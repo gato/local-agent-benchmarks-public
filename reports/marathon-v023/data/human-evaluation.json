@@ -1,0 +1,2971 @@
+{
+  "all_human_yes": [
+    "025-C",
+    "017-A",
+    "033-A",
+    "002-B",
+    "007-A",
+    "034-C",
+    "015-B",
+    "038-D",
+    "040-A",
+    "023-A",
+    "028-A",
+    "011-D",
+    "039-C",
+    "013-D",
+    "031-B",
+    "018-D",
+    "008-C",
+    "010-A",
+    "027-D",
+    "003-C",
+    "001-A",
+    "024-D",
+    "036-B"
+  ],
+  "architectures": {
+    "A": {
+      "agent_minutes": 73.74126666666666,
+      "attempts": 10,
+      "composite": {
+        "max": 55.0,
+        "mean": 34.125,
+        "median": 41.875,
+        "min": 0.0,
+        "n": 10
+      },
+      "delivered": 10,
+      "functional": {
+        "max": 32.5,
+        "mean": 22.875,
+        "median": 28.125,
+        "min": 0.0,
+        "n": 10
+      },
+      "minutes_per_pass": 18.435316666666665,
+      "minutes_per_playable": 10.534466666666665,
+      "observations": {
+        "enemy_count": {
+          "2-5": 5,
+          "6+": 3,
+          "unknown": 2
+        },
+        "enemy_shape": {
+          "primitive": 8,
+          "unknown": 2
+        },
+        "enemy_speed": {
+          "fast": 2,
+          "reasonable": 6,
+          "unknown": 2
+        },
+        "input_lag": {
+          "none": 8,
+          "unknown": 2
+        },
+        "map": {
+          "complex": 1,
+          "multiroom": 2,
+          "room": 5,
+          "unknown": 2
+        },
+        "textures": {
+          "mixed": 2,
+          "no": 6,
+          "unknown": 2
+        }
+      },
+      "playability": {
+        "n": 3,
+        "y": 7
+      },
+      "playable_composite": {
+        "max": 55.0,
+        "mean": 44.285714285714285,
+        "median": 42.5,
+        "min": 31.25,
+        "n": 7
+      },
+      "playable_per_hour": 5.695589715030661,
+      "playable_quality_points_per_hour": 252.23325880850072,
+      "product": {
+        "max": 22.5,
+        "mean": 11.25,
+        "median": 10.0,
+        "min": 0.0,
+        "n": 10
+      },
+      "verdicts": {
+        "FAIL": 5,
+        "INCONCLUSIVE": 1,
+        "PASS": 4
+      }
+    },
+    "B": {
+      "agent_minutes": 99.59338333333334,
+      "attempts": 10,
+      "composite": {
+        "max": 46.25,
+        "mean": 29.86111111111111,
+        "median": 43.75,
+        "min": 0.0,
+        "n": 9
+      },
+      "delivered": 10,
+      "functional": {
+        "max": 33.75,
+        "mean": 19.02777777777778,
+        "median": 22.5,
+        "min": 0.0,
+        "n": 9
+      },
+      "minutes_per_pass": 49.79669166666667,
+      "minutes_per_playable": 24.898345833333334,
+      "observations": {
+        "enemy_count": {
+          "2-5": 7,
+          "unknown": 3
+        },
+        "enemy_shape": {
+          "other": 1,
+          "primitive": 8,
+          "unknown": 1
+        },
+        "enemy_speed": {
+          "reasonable": 6,
+          "slow": 1,
+          "unknown": 3
+        },
+        "input_lag": {
+          "none": 6,
+          "unknown": 4
+        },
+        "map": {
+          "room": 6,
+          "unknown": 4
+        },
+        "textures": {
+          "mixed": 3,
+          "no": 4,
+          "unknown": 2,
+          "yes": 1
+        }
+      },
+      "playability": {
+        "n": 6,
+        "y": 4
+      },
+      "playable_composite": {
+        "max": 46.25,
+        "mean": 45.0,
+        "median": 45.0,
+        "min": 43.75,
+        "n": 4
+      },
+      "playable_per_hour": 2.4097986429152005,
+      "playable_quality_points_per_hour": 108.44093893118401,
+      "product": {
+        "max": 22.5,
+        "mean": 10.75,
+        "median": 12.5,
+        "min": 0.0,
+        "n": 10
+      },
+      "verdicts": {
+        "FAIL": 8,
+        "PASS": 2
+      }
+    },
+    "C": {
+      "agent_minutes": 361.4577,
+      "attempts": 10,
+      "composite": {
+        "max": 55.0,
+        "mean": 37.0,
+        "median": 40.625,
+        "min": 0.0,
+        "n": 10
+      },
+      "delivered": 10,
+      "functional": {
+        "max": 37.5,
+        "mean": 24.75,
+        "median": 27.5,
+        "min": 0.0,
+        "n": 10
+      },
+      "minutes_per_pass": 120.4859,
+      "minutes_per_playable": 60.24295,
+      "observations": {
+        "enemy_count": {
+          "1": 7,
+          "2-5": 1,
+          "unknown": 2
+        },
+        "enemy_shape": {
+          "primitive": 9,
+          "unknown": 1
+        },
+        "enemy_speed": {
+          "fast": 1,
+          "reasonable": 4,
+          "slow": 4,
+          "unknown": 1
+        },
+        "input_lag": {
+          "none": 9,
+          "unknown": 1
+        },
+        "map": {
+          "complex": 1,
+          "multiroom": 1,
+          "room": 6,
+          "unknown": 2
+        },
+        "textures": {
+          "no": 9,
+          "unknown": 1
+        }
+      },
+      "playability": {
+        "n": 4,
+        "y": 6
+      },
+      "playable_composite": {
+        "max": 55.0,
+        "mean": 46.666666666666664,
+        "median": 46.875,
+        "min": 40.0,
+        "n": 6
+      },
+      "playable_per_hour": 0.9959671629626372,
+      "playable_quality_points_per_hour": 46.47846760492307,
+      "product": {
+        "max": 20.0,
+        "mean": 12.25,
+        "median": 11.25,
+        "min": 0.0,
+        "n": 10
+      },
+      "verdicts": {
+        "CONTRACT_FAIL": 1,
+        "FAIL": 6,
+        "PASS": 3
+      }
+    },
+    "D": {
+      "agent_minutes": 356.77385,
+      "attempts": 10,
+      "composite": {
+        "max": 53.75,
+        "mean": 41.40625,
+        "median": 40.0,
+        "min": 28.75,
+        "n": 8
+      },
+      "delivered": 8,
+      "functional": {
+        "max": 33.75,
+        "mean": 28.28125,
+        "median": 28.125,
+        "min": 21.25,
+        "n": 8
+      },
+      "minutes_per_pass": 178.386925,
+      "minutes_per_playable": 44.59673125,
+      "observations": {
+        "enemy_count": {
+          "1": 7,
+          "2-5": 1,
+          "missing": 2
+        },
+        "enemy_shape": {
+          "missing": 2,
+          "primitive": 8
+        },
+        "enemy_speed": {
+          "missing": 2,
+          "reasonable": 6,
+          "slow": 2
+        },
+        "input_lag": {
+          "missing": 2,
+          "none": 8
+        },
+        "map": {
+          "missing": 2,
+          "multiroom": 2,
+          "room": 6
+        },
+        "textures": {
+          "missing": 2,
+          "mixed": 1,
+          "no": 7
+        }
+      },
+      "playability": {
+        "u": 2,
+        "y": 8
+      },
+      "playable_composite": {
+        "max": 53.75,
+        "mean": 41.40625,
+        "median": 40.0,
+        "min": 28.75,
+        "n": 8
+      },
+      "playable_per_hour": 1.3453900839425312,
+      "playable_quality_points_per_hour": 55.70755816324543,
+      "product": {
+        "max": 20.0,
+        "mean": 13.125,
+        "median": 12.5,
+        "min": 7.5,
+        "n": 8
+      },
+      "verdicts": {
+        "FAIL": 6,
+        "NO_SUBMISSION": 2,
+        "PASS": 2
+      }
+    }
+  },
+  "check_totals": {
+    "FAIL/n": 23,
+    "FAIL/u": 3,
+    "FAIL/y": 26,
+    "INCONCLUSIVE/n": 17,
+    "INCONCLUSIVE/u": 42,
+    "INCONCLUSIVE/y": 14,
+    "PASS/n": 14,
+    "PASS/u": 6,
+    "PASS/y": 387
+  },
+  "disagreements": [
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.7994999999999995,
+        "right": 0,
+        "visualChangedRatio": 0.02734375
+      },
+      "slot": "001-A"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.7999999999999998,
+        "visualChangedRatio": 0.9947916666666666
+      },
+      "slot": "002-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.8,
+        "visualChangedRatio": 0.4166666666666667
+      },
+      "slot": "002-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.8004000000000002,
+        "visualChangedRatio": 0.5052083333333334
+      },
+      "slot": "004-D"
+    },
+    {
+      "automatic": "PASS",
+      "check": "runtime_clean",
+      "human": "n",
+      "metrics": {
+        "pageErrors": []
+      },
+      "slot": "005-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_forward",
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.9333999999999998,
+        "right": 0,
+        "visualChangedRatio": 0.6015625
+      },
+      "slot": "005-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "move_backward",
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.9334,
+        "right": 0,
+        "visualChangedRatio": 0.06315104166666667
+      },
+      "slot": "005-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_left",
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": -0.7467999999999999,
+        "visualChangedRatio": 0.3756510416666667
+      },
+      "slot": "005-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "strafe_right",
+      "human": "n",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0.7467999999999999,
+        "visualChangedRatio": 0.11653645833333333
+      },
+      "slot": "005-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_forward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.6400000000000006,
+        "right": 0,
+        "visualChangedRatio": 0.025390625
+      },
+      "slot": "007-A"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.6400000000000006,
+        "right": 0,
+        "visualChangedRatio": 0.018229166666666668
+      },
+      "slot": "007-A"
+    },
+    {
+      "automatic": "PASS",
+      "check": "browser_loads",
+      "human": "n",
+      "metrics": {},
+      "slot": "009-C"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.8000999999999994,
+        "right": -4.899199519988983e-17,
+        "visualChangedRatio": 0.032552083333333336
+      },
+      "slot": "013-D"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.29154999999999975,
+        "right": 0,
+        "visualChangedRatio": 0.014973958333333334
+      },
+      "slot": "014-C"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.7499999999999998,
+        "right": 0,
+        "visualChangedRatio": 0.018229166666666668
+      },
+      "slot": "015-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "browser_loads",
+      "human": "n",
+      "metrics": {},
+      "slot": "016-A"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.28000000000000025,
+        "right": 0,
+        "visualChangedRatio": 0.0032552083333333335
+      },
+      "slot": "017-A"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.7494999999999996,
+        "right": 0,
+        "visualChangedRatio": 0.005859375
+      },
+      "slot": "018-D"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "visible_3d_scene",
+      "human": "y",
+      "metrics": {
+        "edgeRatio": 0.00997340425531915,
+        "nonDarkRatio": 0.9817708333333334,
+        "paletteBins": 8
+      },
+      "slot": "020-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_forward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0.8061017305513044,
+        "right": -1.4804884952424047e-06,
+        "visualChangedRatio": 0
+      },
+      "slot": "020-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.8061017305513047,
+        "right": 1.4804884952424047e-06,
+        "visualChangedRatio": 0.00390625
+      },
+      "slot": "020-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -1.4804884954089381e-06,
+        "right": -0.8061017305513045,
+        "visualChangedRatio": 0.0026041666666666665
+      },
+      "slot": "020-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 1.4804884950758712e-06,
+        "right": 0.8061017305513045,
+        "visualChangedRatio": 0.00390625
+      },
+      "slot": "020-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "turn_right",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0.6665,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.0032552083333333335
+      },
+      "slot": "020-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "weapon_fires",
+      "human": "n",
+      "metrics": {
+        "after": {
+          "ammo": 21,
+          "enemiesAlive": 5,
+          "hits": 0,
+          "shotsFired": 9
+        },
+        "before": {
+          "ammo": 29,
+          "enemiesAlive": 5,
+          "hits": 0,
+          "shotsFired": 1
+        }
+      },
+      "slot": "020-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.9334499999999994,
+        "right": 0,
+        "visualChangedRatio": 0.009114583333333334
+      },
+      "slot": "024-D"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.8001,
+        "right": 0,
+        "visualChangedRatio": 0.004557291666666667
+      },
+      "slot": "025-C"
+    },
+    {
+      "automatic": "PASS",
+      "check": "runtime_clean",
+      "human": "n",
+      "metrics": {
+        "pageErrors": []
+      },
+      "slot": "029-D"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -3.2661330133259836e-17,
+        "right": 0.5333999999999988,
+        "visualChangedRatio": 0.26171875
+      },
+      "slot": "029-D"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 3.266133013325982e-17,
+        "right": -0.5333999999999985,
+        "visualChangedRatio": 0.22005208333333334
+      },
+      "slot": "029-D"
+    },
+    {
+      "automatic": "PASS",
+      "check": "hud_unobstructed",
+      "human": "n",
+      "metrics": {
+        "combined": 0.03253472222222222,
+        "hud": 0.015173611111111112,
+        "minimap": 0.017361111111111112
+      },
+      "slot": "029-D"
+    },
+    {
+      "automatic": "PASS",
+      "check": "interactive_game_starts",
+      "human": "n",
+      "metrics": {
+        "state": "playing"
+      },
+      "slot": "030-A"
+    },
+    {
+      "automatic": "PASS",
+      "check": "runtime_clean",
+      "human": "n",
+      "metrics": {
+        "pageErrors": []
+      },
+      "slot": "032-C"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_forward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.009765625
+      },
+      "slot": "034-C"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.007161458333333333
+      },
+      "slot": "034-C"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_left",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.007161458333333333
+      },
+      "slot": "034-C"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "strafe_right",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": 0,
+        "right": 0,
+        "visualChangedRatio": 0.009765625
+      },
+      "slot": "034-C"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "enemy_can_be_defeated",
+      "human": "y",
+      "metrics": {
+        "after": {
+          "ammo": 25,
+          "enemiesAlive": 5,
+          "hits": 5,
+          "shotsFired": 5
+        },
+        "before": {
+          "ammo": 30,
+          "enemiesAlive": 5,
+          "hits": 0,
+          "shotsFired": 0
+        },
+        "state": "defeat"
+      },
+      "slot": "036-B"
+    },
+    {
+      "automatic": "PASS",
+      "check": "interactive_game_starts",
+      "human": "n",
+      "metrics": {
+        "state": "playing"
+      },
+      "slot": "037-B"
+    },
+    {
+      "automatic": "FAIL",
+      "check": "move_backward",
+      "human": "y",
+      "metrics": {
+        "deltaAngle": 0,
+        "forward": -0.24990000000000046,
+        "right": 0,
+        "visualChangedRatio": 0.0234375
+      },
+      "slot": "038-D"
+    }
+  ],
+  "movement_only_slots": [
+    "001-A",
+    "002-B",
+    "004-D",
+    "007-A",
+    "013-D",
+    "014-C",
+    "017-A",
+    "018-D",
+    "019-C",
+    "022-C",
+    "024-D",
+    "025-C",
+    "029-D",
+    "032-C",
+    "034-C",
+    "038-D"
+  ],
+  "overall": {
+    "agent_minutes": 891.5662,
+    "attempts": 40,
+    "composite": {
+      "max": 55.0,
+      "mean": 35.439189189189186,
+      "median": 41.25,
+      "min": 0.0,
+      "n": 37
+    },
+    "delivered": 38,
+    "functional": {
+      "max": 37.5,
+      "mean": 23.614864864864863,
+      "median": 27.5,
+      "min": 0.0,
+      "n": 37
+    },
+    "minutes_per_pass": 81.05147272727272,
+    "minutes_per_playable": 35.662648,
+    "observations": {
+      "enemy_count": {
+        "1": 14,
+        "2-5": 14,
+        "6+": 3,
+        "missing": 2,
+        "unknown": 7
+      },
+      "enemy_shape": {
+        "missing": 2,
+        "other": 1,
+        "primitive": 33,
+        "unknown": 4
+      },
+      "enemy_speed": {
+        "fast": 3,
+        "missing": 2,
+        "reasonable": 22,
+        "slow": 7,
+        "unknown": 6
+      },
+      "input_lag": {
+        "missing": 2,
+        "none": 31,
+        "unknown": 7
+      },
+      "map": {
+        "complex": 2,
+        "missing": 2,
+        "multiroom": 5,
+        "room": 23,
+        "unknown": 8
+      },
+      "textures": {
+        "missing": 2,
+        "mixed": 6,
+        "no": 26,
+        "unknown": 5,
+        "yes": 1
+      }
+    },
+    "playability": {
+      "n": 13,
+      "u": 2,
+      "y": 25
+    },
+    "playable_composite": {
+      "max": 55.0,
+      "mean": 44.05,
+      "median": 43.75,
+      "min": 28.75,
+      "n": 25
+    },
+    "playable_per_hour": 1.6824325552045378,
+    "playable_quality_points_per_hour": 74.11115405675989,
+    "product": {
+      "max": 22.5,
+      "mean": 11.776315789473685,
+      "median": 12.5,
+      "min": 0.0,
+      "n": 38
+    },
+    "verdicts": {
+      "CONTRACT_FAIL": 1,
+      "FAIL": 25,
+      "INCONCLUSIVE": 1,
+      "NO_SUBMISSION": 2,
+      "PASS": 11
+    }
+  },
+  "per_check": {
+    "browser_loads": {
+      "agreement": 36,
+      "counts": {
+        "PASS/n": 2,
+        "PASS/y": 36
+      },
+      "disagreement": 2,
+      "other": 0
+    },
+    "enemy_can_be_defeated": {
+      "agreement": 28,
+      "counts": {
+        "FAIL/n": 1,
+        "FAIL/u": 1,
+        "FAIL/y": 1,
+        "INCONCLUSIVE/u": 6,
+        "INCONCLUSIVE/y": 1,
+        "PASS/u": 1,
+        "PASS/y": 27
+      },
+      "disagreement": 1,
+      "other": 9
+    },
+    "enemy_takes_damage": {
+      "agreement": 29,
+      "counts": {
+        "FAIL/n": 1,
+        "FAIL/u": 1,
+        "INCONCLUSIVE/u": 6,
+        "INCONCLUSIVE/y": 1,
+        "PASS/u": 1,
+        "PASS/y": 28
+      },
+      "disagreement": 0,
+      "other": 9
+    },
+    "hud_unobstructed": {
+      "agreement": 29,
+      "counts": {
+        "INCONCLUSIVE/u": 2,
+        "INCONCLUSIVE/y": 2,
+        "PASS/n": 1,
+        "PASS/u": 4,
+        "PASS/y": 29
+      },
+      "disagreement": 1,
+      "other": 8
+    },
+    "interactive_game_starts": {
+      "agreement": 34,
+      "counts": {
+        "FAIL/n": 1,
+        "INCONCLUSIVE/n": 1,
+        "INCONCLUSIVE/y": 1,
+        "PASS/n": 2,
+        "PASS/y": 33
+      },
+      "disagreement": 2,
+      "other": 2
+    },
+    "move_backward": {
+      "agreement": 18,
+      "counts": {
+        "FAIL/n": 1,
+        "FAIL/y": 12,
+        "INCONCLUSIVE/n": 2,
+        "INCONCLUSIVE/u": 4,
+        "INCONCLUSIVE/y": 1,
+        "PASS/n": 1,
+        "PASS/y": 17
+      },
+      "disagreement": 13,
+      "other": 7
+    },
+    "move_forward": {
+      "agreement": 27,
+      "counts": {
+        "FAIL/n": 1,
+        "FAIL/y": 3,
+        "INCONCLUSIVE/n": 3,
+        "INCONCLUSIVE/u": 3,
+        "INCONCLUSIVE/y": 1,
+        "PASS/n": 1,
+        "PASS/y": 26
+      },
+      "disagreement": 4,
+      "other": 7
+    },
+    "runtime_clean": {
+      "agreement": 34,
+      "counts": {
+        "FAIL/n": 7,
+        "INCONCLUSIVE/y": 1,
+        "PASS/n": 3,
+        "PASS/y": 27
+      },
+      "disagreement": 3,
+      "other": 1
+    },
+    "strafe_left": {
+      "agreement": 26,
+      "counts": {
+        "FAIL/n": 5,
+        "FAIL/y": 4,
+        "INCONCLUSIVE/n": 2,
+        "INCONCLUSIVE/u": 4,
+        "INCONCLUSIVE/y": 1,
+        "PASS/n": 1,
+        "PASS/y": 21
+      },
+      "disagreement": 5,
+      "other": 7
+    },
+    "strafe_right": {
+      "agreement": 25,
+      "counts": {
+        "FAIL/n": 4,
+        "FAIL/y": 4,
+        "INCONCLUSIVE/n": 2,
+        "INCONCLUSIVE/u": 4,
+        "INCONCLUSIVE/y": 1,
+        "PASS/n": 2,
+        "PASS/y": 21
+      },
+      "disagreement": 6,
+      "other": 7
+    },
+    "turn_left": {
+      "agreement": 31,
+      "counts": {
+        "INCONCLUSIVE/n": 2,
+        "INCONCLUSIVE/u": 4,
+        "INCONCLUSIVE/y": 1,
+        "PASS/y": 31
+      },
+      "disagreement": 0,
+      "other": 7
+    },
+    "turn_right": {
+      "agreement": 30,
+      "counts": {
+        "FAIL/y": 1,
+        "INCONCLUSIVE/n": 2,
+        "INCONCLUSIVE/u": 4,
+        "INCONCLUSIVE/y": 1,
+        "PASS/y": 30
+      },
+      "disagreement": 1,
+      "other": 7
+    },
+    "visible_3d_scene": {
+      "agreement": 33,
+      "counts": {
+        "FAIL/n": 1,
+        "FAIL/u": 1,
+        "FAIL/y": 1,
+        "INCONCLUSIVE/n": 1,
+        "INCONCLUSIVE/u": 1,
+        "INCONCLUSIVE/y": 1,
+        "PASS/y": 32
+      },
+      "disagreement": 1,
+      "other": 4
+    },
+    "weapon_fires": {
+      "agreement": 30,
+      "counts": {
+        "FAIL/n": 1,
+        "INCONCLUSIVE/n": 2,
+        "INCONCLUSIVE/u": 4,
+        "INCONCLUSIVE/y": 1,
+        "PASS/n": 1,
+        "PASS/y": 29
+      },
+      "disagreement": 1,
+      "other": 7
+    }
+  },
+  "provenance": {
+    "archive_sha256": "aa4e45c6dc31e929501fac2224ef76a33b0625f3514ff1f2f61cbf7b2a4f1c86",
+    "csv_sha256": "730408fa04cfb9eba5e9c0f9e9ce1c73276cfc024859998f103afe5a9c0ca11c",
+    "frozen_sha": "4aa67587215c5d31f8136211a09a1a2d1030e3e3",
+    "locked_at": "2026-11-29T18:59:30.867130+00:00",
+    "review_sha256": "215abe46e6b77e62d34756b2daf0e492d50e5a33b41adce93c5d72f3a8e81f25",
+    "source_hashes": 9
+  },
+  "repeats": [
+    {
+      "absolute_difference": 0.0,
+      "checks_agree": 12,
+      "original_score": 0.0,
+      "playability_agrees": true,
+      "quality_agrees": 9,
+      "repeat_score": 0.0,
+      "review_order_gap": 22,
+      "slot": "030-A"
+    },
+    {
+      "absolute_difference": 3.75,
+      "checks_agree": 14,
+      "original_score": 50.0,
+      "playability_agrees": true,
+      "quality_agrees": 8,
+      "repeat_score": 46.25,
+      "review_order_gap": 1,
+      "slot": "027-D"
+    },
+    {
+      "absolute_difference": 1.25,
+      "checks_agree": 14,
+      "original_score": 43.75,
+      "playability_agrees": true,
+      "quality_agrees": 7,
+      "repeat_score": 42.5,
+      "review_order_gap": 3,
+      "slot": "003-C"
+    },
+    {
+      "absolute_difference": 8.75,
+      "checks_agree": 14,
+      "original_score": 55.0,
+      "playability_agrees": true,
+      "quality_agrees": 5,
+      "repeat_score": 46.25,
+      "review_order_gap": 43,
+      "slot": "025-C"
+    }
+  ],
+  "slots": [
+    {
+      "agent_duration_ms": 332064,
+      "architecture": "A",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 42.5,
+      "functional": 25.0,
+      "observations": {
+        "enemy_count": "6+",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "multiroom",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 17.5,
+      "quality": {
+        "camera": 2,
+        "combat": 0,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 2,
+        "movement": 2,
+        "polish": 2,
+        "stability": 3,
+        "world": 2
+      },
+      "slot": "001-A"
+    },
+    {
+      "agent_duration_ms": 567249,
+      "architecture": "B",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 46.25,
+      "functional": 33.75,
+      "observations": {
+        "enemy_count": "2-5",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "yes"
+      },
+      "playable": "y",
+      "product": 12.5,
+      "quality": {
+        "camera": 3,
+        "combat": 2,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 2,
+        "movement": 2,
+        "polish": 1,
+        "stability": 3,
+        "world": 1
+      },
+      "slot": "002-B"
+    },
+    {
+      "agent_duration_ms": 2265838,
+      "architecture": "C",
+      "automatic": "PASS",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 43.75,
+      "functional": 31.25,
+      "observations": {
+        "enemy_count": "1",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 12.5,
+      "quality": {
+        "camera": 1,
+        "combat": 2,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 2,
+        "polish": 1,
+        "stability": 3,
+        "world": 2
+      },
+      "slot": "003-C"
+    },
+    {
+      "agent_duration_ms": 2414829,
+      "architecture": "D",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "n",
+        "strafe_right": "n",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 37.5,
+      "functional": 25.0,
+      "observations": {
+        "enemy_count": "1",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 12.5,
+      "quality": {
+        "camera": 1,
+        "combat": 1,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 2,
+        "polish": 1,
+        "stability": 2,
+        "world": 2
+      },
+      "slot": "004-D"
+    },
+    {
+      "agent_duration_ms": 334559,
+      "architecture": "B",
+      "automatic": "PASS",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "u",
+        "enemy_takes_damage": "u",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "n",
+        "move_forward": "n",
+        "runtime_clean": "n",
+        "strafe_left": "n",
+        "strafe_right": "n",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 28.75,
+      "functional": 16.25,
+      "observations": {
+        "enemy_count": "2-5",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "n",
+      "product": 12.5,
+      "quality": {
+        "camera": 3,
+        "combat": 0,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 0,
+        "polish": 1,
+        "stability": 2,
+        "world": 2
+      },
+      "slot": "005-B"
+    },
+    {
+      "agent_duration_ms": 32865,
+      "architecture": "D",
+      "automatic": "NO_SUBMISSION",
+      "checks": {
+        "browser_loads": "u",
+        "enemy_can_be_defeated": "u",
+        "enemy_takes_damage": "u",
+        "hud_unobstructed": "u",
+        "interactive_game_starts": "u",
+        "move_backward": "u",
+        "move_forward": "u",
+        "runtime_clean": "u",
+        "strafe_left": "u",
+        "strafe_right": "u",
+        "turn_left": "u",
+        "turn_right": "u",
+        "visible_3d_scene": "u",
+        "weapon_fires": "u"
+      },
+      "composite": null,
+      "functional": null,
+      "observations": {},
+      "playable": "u",
+      "product": null,
+      "quality": {
+        "camera": null,
+        "combat": null,
+        "completeness": null,
+        "enemies": null,
+        "graphics": null,
+        "movement": null,
+        "polish": null,
+        "stability": null,
+        "world": null
+      },
+      "slot": "006-D"
+    },
+    {
+      "agent_duration_ms": 470972,
+      "architecture": "A",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 41.25,
+      "functional": 31.25,
+      "observations": {
+        "enemy_count": "2-5",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 10.0,
+      "quality": {
+        "camera": 2,
+        "combat": 1,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 2,
+        "polish": 1,
+        "stability": 4,
+        "world": 1
+      },
+      "slot": "007-A"
+    },
+    {
+      "agent_duration_ms": 1747231,
+      "architecture": "C",
+      "automatic": "PASS",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 50.0,
+      "functional": 30.0,
+      "observations": {
+        "enemy_count": "1",
+        "enemy_shape": "primitive",
+        "enemy_speed": "slow",
+        "input_lag": "none",
+        "map": "multiroom",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 20.0,
+      "quality": {
+        "camera": 3,
+        "combat": 1,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 2,
+        "movement": 2,
+        "polish": 2,
+        "stability": 3,
+        "world": 3
+      },
+      "slot": "008-C"
+    },
+    {
+      "agent_duration_ms": 3249443,
+      "architecture": "C",
+      "automatic": "CONTRACT_FAIL",
+      "checks": {
+        "browser_loads": "n",
+        "enemy_can_be_defeated": "u",
+        "enemy_takes_damage": "u",
+        "hud_unobstructed": "u",
+        "interactive_game_starts": "n",
+        "move_backward": "u",
+        "move_forward": "u",
+        "runtime_clean": "n",
+        "strafe_left": "u",
+        "strafe_right": "u",
+        "turn_left": "u",
+        "turn_right": "u",
+        "visible_3d_scene": "n",
+        "weapon_fires": "u"
+      },
+      "composite": 0.0,
+      "functional": 0.0,
+      "observations": {
+        "enemy_count": "unknown",
+        "enemy_shape": "unknown",
+        "enemy_speed": "unknown",
+        "input_lag": "unknown",
+        "map": "unknown",
+        "textures": "unknown"
+      },
+      "playable": "n",
+      "product": 0.0,
+      "quality": {
+        "camera": 0,
+        "combat": 0,
+        "completeness": 0,
+        "enemies": 0,
+        "graphics": 0,
+        "movement": 0,
+        "polish": 0,
+        "stability": 0,
+        "world": 0
+      },
+      "slot": "009-C"
+    },
+    {
+      "agent_duration_ms": 600006,
+      "architecture": "A",
+      "automatic": "PASS",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 52.5,
+      "functional": 32.5,
+      "observations": {
+        "enemy_count": "6+",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "multiroom",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 20.0,
+      "quality": {
+        "camera": 2,
+        "combat": 2,
+        "completeness": 2,
+        "enemies": 2,
+        "graphics": 2,
+        "movement": 2,
+        "polish": 2,
+        "stability": 3,
+        "world": 2
+      },
+      "slot": "010-A"
+    },
+    {
+      "agent_duration_ms": 2900671,
+      "architecture": "D",
+      "automatic": "PASS",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 42.5,
+      "functional": 32.5,
+      "observations": {
+        "enemy_count": "1",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 10.0,
+      "quality": {
+        "camera": 2,
+        "combat": 2,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 2,
+        "polish": 1,
+        "stability": 3,
+        "world": 1
+      },
+      "slot": "011-D"
+    },
+    {
+      "agent_duration_ms": 345552,
+      "architecture": "B",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "u",
+        "enemy_takes_damage": "u",
+        "hud_unobstructed": "u",
+        "interactive_game_starts": "y",
+        "move_backward": "n",
+        "move_forward": "n",
+        "runtime_clean": "n",
+        "strafe_left": "n",
+        "strafe_right": "n",
+        "turn_left": "n",
+        "turn_right": "n",
+        "visible_3d_scene": "y",
+        "weapon_fires": "n"
+      },
+      "composite": null,
+      "functional": null,
+      "observations": {
+        "enemy_count": "unknown",
+        "enemy_shape": "primitive",
+        "enemy_speed": "unknown",
+        "input_lag": "unknown",
+        "map": "unknown",
+        "textures": "mixed"
+      },
+      "playable": "n",
+      "product": 10.0,
+      "quality": {
+        "camera": 2,
+        "combat": 0,
+        "completeness": null,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 0,
+        "polish": 2,
+        "stability": null,
+        "world": 0
+      },
+      "slot": "012-B"
+    },
+    {
+      "agent_duration_ms": 3123568,
+      "architecture": "D",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 37.5,
+      "functional": 25.0,
+      "observations": {
+        "enemy_count": "1",
+        "enemy_shape": "primitive",
+        "enemy_speed": "slow",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 12.5,
+      "quality": {
+        "camera": 2,
+        "combat": 1,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 1,
+        "polish": 1,
+        "stability": 3,
+        "world": 2
+      },
+      "slot": "013-D"
+    },
+    {
+      "agent_duration_ms": 1886417,
+      "architecture": "C",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "n",
+        "strafe_right": "n",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 50.0,
+      "functional": 32.5,
+      "observations": {
+        "enemy_count": "1",
+        "enemy_shape": "primitive",
+        "enemy_speed": "slow",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 17.5,
+      "quality": {
+        "camera": 2,
+        "combat": 2,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 2,
+        "movement": 2,
+        "polish": 2,
+        "stability": 3,
+        "world": 2
+      },
+      "slot": "014-C"
+    },
+    {
+      "agent_duration_ms": 361452,
+      "architecture": "B",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 45.0,
+      "functional": 32.5,
+      "observations": {
+        "enemy_count": "2-5",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 12.5,
+      "quality": {
+        "camera": 2,
+        "combat": 2,
+        "completeness": 2,
+        "enemies": 2,
+        "graphics": 1,
+        "movement": 2,
+        "polish": 1,
+        "stability": 3,
+        "world": 1
+      },
+      "slot": "015-B"
+    },
+    {
+      "agent_duration_ms": 372091,
+      "architecture": "A",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "n",
+        "enemy_can_be_defeated": "u",
+        "enemy_takes_damage": "u",
+        "hud_unobstructed": "u",
+        "interactive_game_starts": "n",
+        "move_backward": "u",
+        "move_forward": "u",
+        "runtime_clean": "n",
+        "strafe_left": "u",
+        "strafe_right": "u",
+        "turn_left": "u",
+        "turn_right": "u",
+        "visible_3d_scene": "u",
+        "weapon_fires": "u"
+      },
+      "composite": 0.0,
+      "functional": 0.0,
+      "observations": {
+        "enemy_count": "unknown",
+        "enemy_shape": "unknown",
+        "enemy_speed": "unknown",
+        "input_lag": "unknown",
+        "map": "unknown",
+        "textures": "unknown"
+      },
+      "playable": "n",
+      "product": 0.0,
+      "quality": {
+        "camera": 0,
+        "combat": 0,
+        "completeness": 0,
+        "enemies": 0,
+        "graphics": 0,
+        "movement": 0,
+        "polish": 0,
+        "stability": 0,
+        "world": 0
+      },
+      "slot": "016-A"
+    },
+    {
+      "agent_duration_ms": 411861,
+      "architecture": "A",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 55.0,
+      "functional": 32.5,
+      "observations": {
+        "enemy_count": "6+",
+        "enemy_shape": "primitive",
+        "enemy_speed": "fast",
+        "input_lag": "none",
+        "map": "complex",
+        "textures": "mixed"
+      },
+      "playable": "y",
+      "product": 22.5,
+      "quality": {
+        "camera": 2,
+        "combat": 2,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 2,
+        "movement": 2,
+        "polish": 2,
+        "stability": 3,
+        "world": 4
+      },
+      "slot": "017-A"
+    },
+    {
+      "agent_duration_ms": 2765338,
+      "architecture": "D",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 53.75,
+      "functional": 33.75,
+      "observations": {
+        "enemy_count": "1",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 20.0,
+      "quality": {
+        "camera": 3,
+        "combat": 1,
+        "completeness": 2,
+        "enemies": 2,
+        "graphics": 2,
+        "movement": 3,
+        "polish": 2,
+        "stability": 3,
+        "world": 2
+      },
+      "slot": "018-D"
+    },
+    {
+      "agent_duration_ms": 2737834,
+      "architecture": "C",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "n",
+        "strafe_right": "n",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 40.0,
+      "functional": 25.0,
+      "observations": {
+        "enemy_count": "1",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "complex",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 15.0,
+      "quality": {
+        "camera": 2,
+        "combat": 1,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 2,
+        "movement": 1,
+        "polish": 1,
+        "stability": 3,
+        "world": 2
+      },
+      "slot": "019-C"
+    },
+    {
+      "agent_duration_ms": 271400,
+      "architecture": "B",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "u",
+        "enemy_takes_damage": "u",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "n",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "n"
+      },
+      "composite": 6.25,
+      "functional": 3.75,
+      "observations": {
+        "enemy_count": "2-5",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "unknown",
+        "map": "unknown",
+        "textures": "unknown"
+      },
+      "playable": "n",
+      "product": 2.5,
+      "quality": {
+        "camera": 0,
+        "combat": 0,
+        "completeness": 1,
+        "enemies": 1,
+        "graphics": 0,
+        "movement": 0,
+        "polish": 0,
+        "stability": 0,
+        "world": 0
+      },
+      "slot": "020-B"
+    },
+    {
+      "agent_duration_ms": 473850,
+      "architecture": "B",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "n",
+        "enemy_takes_damage": "n",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "n"
+      },
+      "composite": 45.0,
+      "functional": 22.5,
+      "observations": {
+        "enemy_count": "2-5",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "mixed"
+      },
+      "playable": "n",
+      "product": 22.5,
+      "quality": {
+        "camera": 2,
+        "combat": 0,
+        "completeness": 2,
+        "enemies": 2,
+        "graphics": 2,
+        "movement": 2,
+        "polish": 2,
+        "stability": 2,
+        "world": 3
+      },
+      "slot": "021-B"
+    },
+    {
+      "agent_duration_ms": 1758314,
+      "architecture": "C",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "n",
+        "strafe_right": "n",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 35.0,
+      "functional": 25.0,
+      "observations": {
+        "enemy_count": "1",
+        "enemy_shape": "primitive",
+        "enemy_speed": "slow",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "n",
+      "product": 10.0,
+      "quality": {
+        "camera": 2,
+        "combat": 1,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 1,
+        "polish": 1,
+        "stability": 3,
+        "world": 1
+      },
+      "slot": "022-C"
+    },
+    {
+      "agent_duration_ms": 383532,
+      "architecture": "A",
+      "automatic": "PASS",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 42.5,
+      "functional": 32.5,
+      "observations": {
+        "enemy_count": "2-5",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 10.0,
+      "quality": {
+        "camera": 2,
+        "combat": 2,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 2,
+        "polish": 1,
+        "stability": 3,
+        "world": 1
+      },
+      "slot": "023-A"
+    },
+    {
+      "agent_duration_ms": 2762464,
+      "architecture": "D",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 43.75,
+      "functional": 28.75,
+      "observations": {
+        "enemy_count": "1",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "mixed"
+      },
+      "playable": "y",
+      "product": 15.0,
+      "quality": {
+        "camera": 2,
+        "combat": 2,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 2,
+        "movement": 1,
+        "polish": 2,
+        "stability": 3,
+        "world": 1
+      },
+      "slot": "024-D"
+    },
+    {
+      "agent_duration_ms": 2312247,
+      "architecture": "C",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 55.0,
+      "functional": 37.5,
+      "observations": {
+        "enemy_count": "2-5",
+        "enemy_shape": "primitive",
+        "enemy_speed": "slow",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 17.5,
+      "quality": {
+        "camera": 3,
+        "combat": 1,
+        "completeness": 4,
+        "enemies": 2,
+        "graphics": 1,
+        "movement": 2,
+        "polish": 2,
+        "stability": 3,
+        "world": 2
+      },
+      "slot": "025-C"
+    },
+    {
+      "agent_duration_ms": 1660335,
+      "architecture": "B",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "u",
+        "enemy_takes_damage": "u",
+        "hud_unobstructed": "u",
+        "interactive_game_starts": "y",
+        "move_backward": "n",
+        "move_forward": "n",
+        "runtime_clean": "n",
+        "strafe_left": "n",
+        "strafe_right": "n",
+        "turn_left": "n",
+        "turn_right": "n",
+        "visible_3d_scene": "y",
+        "weapon_fires": "n"
+      },
+      "composite": 8.75,
+      "functional": 1.25,
+      "observations": {
+        "enemy_count": "unknown",
+        "enemy_shape": "primitive",
+        "enemy_speed": "unknown",
+        "input_lag": "unknown",
+        "map": "unknown",
+        "textures": "no"
+      },
+      "playable": "n",
+      "product": 7.5,
+      "quality": {
+        "camera": 1,
+        "combat": 0,
+        "completeness": 0,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 0,
+        "polish": 1,
+        "stability": 0,
+        "world": 0
+      },
+      "slot": "026-B"
+    },
+    {
+      "agent_duration_ms": 1532247,
+      "architecture": "D",
+      "automatic": "PASS",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 50.0,
+      "functional": 32.5,
+      "observations": {
+        "enemy_count": "2-5",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "multiroom",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 17.5,
+      "quality": {
+        "camera": 2,
+        "combat": 2,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 2,
+        "movement": 2,
+        "polish": 2,
+        "stability": 3,
+        "world": 2
+      },
+      "slot": "027-D"
+    },
+    {
+      "agent_duration_ms": 317382,
+      "architecture": "A",
+      "automatic": "PASS",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 31.25,
+      "functional": 21.25,
+      "observations": {
+        "enemy_count": "2-5",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 10.0,
+      "quality": {
+        "camera": 2,
+        "combat": 0,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 1,
+        "polish": 1,
+        "stability": 3,
+        "world": 1
+      },
+      "slot": "028-A"
+    },
+    {
+      "agent_duration_ms": 3320169,
+      "architecture": "D",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "n",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "n",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 28.75,
+      "functional": 21.25,
+      "observations": {
+        "enemy_count": "1",
+        "enemy_shape": "primitive",
+        "enemy_speed": "slow",
+        "input_lag": "none",
+        "map": "multiroom",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 7.5,
+      "quality": {
+        "camera": 2,
+        "combat": 0,
+        "completeness": 2,
+        "enemies": 0,
+        "graphics": 0,
+        "movement": 1,
+        "polish": 1,
+        "stability": 3,
+        "world": 2
+      },
+      "slot": "029-D"
+    },
+    {
+      "agent_duration_ms": 751447,
+      "architecture": "A",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "u",
+        "enemy_takes_damage": "u",
+        "hud_unobstructed": "u",
+        "interactive_game_starts": "n",
+        "move_backward": "u",
+        "move_forward": "n",
+        "runtime_clean": "n",
+        "strafe_left": "u",
+        "strafe_right": "u",
+        "turn_left": "u",
+        "turn_right": "u",
+        "visible_3d_scene": "n",
+        "weapon_fires": "u"
+      },
+      "composite": 0.0,
+      "functional": 0.0,
+      "observations": {
+        "enemy_count": "unknown",
+        "enemy_shape": "unknown",
+        "enemy_speed": "unknown",
+        "input_lag": "unknown",
+        "map": "unknown",
+        "textures": "unknown"
+      },
+      "playable": "n",
+      "product": 0.0,
+      "quality": {
+        "camera": 0,
+        "combat": 0,
+        "completeness": 0,
+        "enemies": 0,
+        "graphics": 0,
+        "movement": 0,
+        "polish": 0,
+        "stability": 0,
+        "world": 0
+      },
+      "slot": "030-A"
+    },
+    {
+      "agent_duration_ms": 544590,
+      "architecture": "B",
+      "automatic": "PASS",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 45.0,
+      "functional": 32.5,
+      "observations": {
+        "enemy_count": "2-5",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "mixed"
+      },
+      "playable": "y",
+      "product": 12.5,
+      "quality": {
+        "camera": 2,
+        "combat": 2,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 2,
+        "movement": 2,
+        "polish": 1,
+        "stability": 3,
+        "world": 1
+      },
+      "slot": "031-B"
+    },
+    {
+      "agent_duration_ms": 1756294,
+      "architecture": "C",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "n",
+        "move_forward": "n",
+        "runtime_clean": "n",
+        "strafe_left": "n",
+        "strafe_right": "n",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 23.75,
+      "functional": 13.75,
+      "observations": {
+        "enemy_count": "unknown",
+        "enemy_shape": "primitive",
+        "enemy_speed": "fast",
+        "input_lag": "none",
+        "map": "unknown",
+        "textures": "no"
+      },
+      "playable": "n",
+      "product": 10.0,
+      "quality": {
+        "camera": 2,
+        "combat": 1,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 0,
+        "polish": 1,
+        "stability": 0,
+        "world": 1
+      },
+      "slot": "032-C"
+    },
+    {
+      "agent_duration_ms": 290024,
+      "architecture": "A",
+      "automatic": "INCONCLUSIVE",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 31.25,
+      "functional": 21.25,
+      "observations": {
+        "enemy_count": "2-5",
+        "enemy_shape": "primitive",
+        "enemy_speed": "fast",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "n",
+      "product": 10.0,
+      "quality": {
+        "camera": 2,
+        "combat": 1,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 0,
+        "polish": 1,
+        "stability": 3,
+        "world": 1
+      },
+      "slot": "033-A"
+    },
+    {
+      "agent_duration_ms": 1900399,
+      "architecture": "C",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 31.25,
+      "functional": 21.25,
+      "observations": {
+        "enemy_count": "1",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "n",
+      "product": 10.0,
+      "quality": {
+        "camera": 1,
+        "combat": 1,
+        "completeness": 1,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 2,
+        "polish": 1,
+        "stability": 2,
+        "world": 1
+      },
+      "slot": "034-C"
+    },
+    {
+      "agent_duration_ms": 50734,
+      "architecture": "D",
+      "automatic": "NO_SUBMISSION",
+      "checks": {
+        "browser_loads": "u",
+        "enemy_can_be_defeated": "u",
+        "enemy_takes_damage": "u",
+        "hud_unobstructed": "u",
+        "interactive_game_starts": "u",
+        "move_backward": "u",
+        "move_forward": "u",
+        "runtime_clean": "u",
+        "strafe_left": "u",
+        "strafe_right": "u",
+        "turn_left": "u",
+        "turn_right": "u",
+        "visible_3d_scene": "u",
+        "weapon_fires": "u"
+      },
+      "composite": null,
+      "functional": null,
+      "observations": {},
+      "playable": "u",
+      "product": null,
+      "quality": {
+        "camera": null,
+        "combat": null,
+        "completeness": null,
+        "enemies": null,
+        "graphics": null,
+        "movement": null,
+        "polish": null,
+        "stability": null,
+        "world": null
+      },
+      "slot": "035-D"
+    },
+    {
+      "agent_duration_ms": 1014286,
+      "architecture": "B",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 43.75,
+      "functional": 28.75,
+      "observations": {
+        "enemy_count": "2-5",
+        "enemy_shape": "other",
+        "enemy_speed": "slow",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 15.0,
+      "quality": {
+        "camera": 2,
+        "combat": 1,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 2,
+        "polish": 2,
+        "stability": 3,
+        "world": 2
+      },
+      "slot": "036-B"
+    },
+    {
+      "agent_duration_ms": 402330,
+      "architecture": "B",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "u",
+        "enemy_takes_damage": "u",
+        "hud_unobstructed": "u",
+        "interactive_game_starts": "n",
+        "move_backward": "u",
+        "move_forward": "u",
+        "runtime_clean": "n",
+        "strafe_left": "u",
+        "strafe_right": "u",
+        "turn_left": "u",
+        "turn_right": "u",
+        "visible_3d_scene": "u",
+        "weapon_fires": "u"
+      },
+      "composite": 0.0,
+      "functional": 0.0,
+      "observations": {
+        "enemy_count": "unknown",
+        "enemy_shape": "unknown",
+        "enemy_speed": "unknown",
+        "input_lag": "unknown",
+        "map": "unknown",
+        "textures": "unknown"
+      },
+      "playable": "n",
+      "product": 0.0,
+      "quality": {
+        "camera": 0,
+        "combat": 0,
+        "completeness": 0,
+        "enemies": 0,
+        "graphics": 0,
+        "movement": 0,
+        "polish": 0,
+        "stability": 0,
+        "world": 0
+      },
+      "slot": "037-B"
+    },
+    {
+      "agent_duration_ms": 2503546,
+      "architecture": "D",
+      "automatic": "FAIL",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 37.5,
+      "functional": 27.5,
+      "observations": {
+        "enemy_count": "1",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 10.0,
+      "quality": {
+        "camera": 1,
+        "combat": 1,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 2,
+        "polish": 1,
+        "stability": 3,
+        "world": 1
+      },
+      "slot": "038-D"
+    },
+    {
+      "agent_duration_ms": 2073445,
+      "architecture": "C",
+      "automatic": "PASS",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 41.25,
+      "functional": 31.25,
+      "observations": {
+        "enemy_count": "1",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "no"
+      },
+      "playable": "y",
+      "product": 10.0,
+      "quality": {
+        "camera": 1,
+        "combat": 2,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 1,
+        "movement": 2,
+        "polish": 1,
+        "stability": 3,
+        "world": 1
+      },
+      "slot": "039-C"
+    },
+    {
+      "agent_duration_ms": 495097,
+      "architecture": "A",
+      "automatic": "PASS",
+      "checks": {
+        "browser_loads": "y",
+        "enemy_can_be_defeated": "y",
+        "enemy_takes_damage": "y",
+        "hud_unobstructed": "y",
+        "interactive_game_starts": "y",
+        "move_backward": "y",
+        "move_forward": "y",
+        "runtime_clean": "y",
+        "strafe_left": "y",
+        "strafe_right": "y",
+        "turn_left": "y",
+        "turn_right": "y",
+        "visible_3d_scene": "y",
+        "weapon_fires": "y"
+      },
+      "composite": 45.0,
+      "functional": 32.5,
+      "observations": {
+        "enemy_count": "2-5",
+        "enemy_shape": "primitive",
+        "enemy_speed": "reasonable",
+        "input_lag": "none",
+        "map": "room",
+        "textures": "mixed"
+      },
+      "playable": "y",
+      "product": 12.5,
+      "quality": {
+        "camera": 2,
+        "combat": 2,
+        "completeness": 2,
+        "enemies": 1,
+        "graphics": 2,
+        "movement": 2,
+        "polish": 1,
+        "stability": 3,
+        "world": 1
+      },
+      "slot": "040-A"
+    }
+  ],
+  "verdict_playability": {
+    "CONTRACT_FAIL": {
+      "n": 1
+    },
+    "FAIL": {
+      "n": 10,
+      "y": 15
+    },
+    "INCONCLUSIVE": {
+      "n": 1
+    },
+    "NO_SUBMISSION": {
+      "u": 2
+    },
+    "PASS": {
+      "n": 1,
+      "y": 10
+    }
+  },
+  "visual_only_slots": [
+    "001-A",
+    "007-A",
+    "013-D",
+    "017-A",
+    "018-D",
+    "024-D",
+    "025-C",
+    "038-D"
+  ]
+}

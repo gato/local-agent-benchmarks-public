@@ -1,0 +1,153 @@
+# DOOM-like Game — Benchmark Task v0.2.2
+
+Build a playable DOOM-like first-person game using static HTML, CSS, and vanilla JavaScript.
+
+## 1. Runtime and delivery requirements
+
+- The submission must contain an `index.html` entry point.
+- The game must run in Chrome/Chromium by opening `index.html` directly using `file://`.
+- No web server, build step, Vite, npm installation, external dependencies, remote assets, or network requests.
+- Use a Canvas 2D element for game graphics.
+- All required code and assets must be included in the submission.
+
+## 2. Controls
+
+Implement the following controls:
+
+- **W:** Move forward.
+- **S:** Move backward.
+- **A:** Strafe left.
+- **D:** Strafe right.
+- **Left Arrow:** Rotate the camera left.
+- **Right Arrow:** Rotate the camera right.
+- **Space:** Fire the equipped weapon.
+- **Enter or a visible Start button:** Begin gameplay.
+
+All movement must be relative to the player's facing direction and correspond correctly to the key names.
+
+## 3. Game functionality
+
+Implement:
+
+- A visible first-person, 3D-style environment with walls and corridors.
+- Navigable space and functioning collision detection.
+- A visible weapon with firing feedback.
+- Ammunition that decreases when firing.
+- At least one enemy that can receive damage and be defeated.
+- Visible player health and ammunition displays.
+- A start screen that transitions into gameplay.
+- A meaningful victory state.
+- A defeat state when the player's health reaches zero.
+- The ability to restart after victory or defeat.
+
+The game must support a complete gameplay loop: **start → navigate → fire → defeat enemies → victory → restart**.
+
+A minimap is optional. If implemented, it must not significantly obstruct gameplay.
+
+## 4. Reproducible starting conditions
+
+For automated testing:
+
+- The player starts in open space with at least **0.5 world units of movement clearance** in all four directions.
+- At least one enemy starts directly in the player's crosshair, unobstructed and within weapon range.
+- That enemy must be defeatable with **six or fewer Space presses**.
+- Weapon cooldowns must permit firing approximately every **300 milliseconds**.
+
+These conditions must be part of the actual playable game, not special behavior implemented exclusively for testing.
+
+## 5. Coordinate system
+
+Use the following conventions:
+
+- Positive X points right/east.
+- Positive Y points down/south.
+- Player angle is measured in radians.
+- Angle 0 faces positive X.
+- Positive angle rotation is visually clockwise.
+
+Movement rules:
+
+- W/S move along the player's facing vector.
+- A/D move perpendicular to the player's facing direction.
+- Right Arrow increases the player angle.
+- Left Arrow decreases the player angle.
+
+## 6. Benchmark observation interface
+
+Expose a read-only, side-effect-free JavaScript interface:
+
+`window.__DOOM_BENCH__.getSnapshot()`
+
+It must return a plain object with the following structure:
+
+```javascript
+{
+  state: "menu" | "playing" | "victory" | "defeat",
+  player: {
+    x: number,
+    y: number,
+    angle: number
+  },
+  combat: {
+    ammo: number,
+    shotsFired: number,
+    hits: number,
+    enemiesAlive: number
+  },
+  ui: {
+    overlays: [
+      {
+        type: "hud" | "minimap",
+        x: number,
+        y: number,
+        width: number,
+        height: number
+      }
+    ]
+  }
+}
+```
+
+The interface must:
+
+- Report actual, live game state.
+- Remain read-only and side-effect-free.
+- Never modify or reset gameplay.
+- Never fabricate telemetry or return simulated responses.
+- Work independently of keyboard and mouse input.
+- Report the same underlying state used by the game itself.
+
+Normal gameplay must work correctly even if this interface is never accessed.
+
+## 7. HUD and minimap constraints
+
+Overlay rectangles must be reported in viewport CSS pixels, using a reference viewport of **960 × 600**.
+
+Maximum coverage:
+
+- HUD: 20% of viewport area.
+- Minimap: 20% of viewport area.
+- Combined overlays: 32% of viewport area.
+
+Include overlays drawn directly into the canvas.
+
+An empty `overlays` array is valid only if no HUD or minimap overlay exists.
+
+Health and ammunition must remain visibly displayed during gameplay.
+
+## 8. Quality and acceptance requirements
+
+The final game must:
+
+- Load without uncaught JavaScript errors.
+- Enter gameplay successfully.
+- Render a recognizable first-person environment.
+- Respond visibly and correctly to all directional controls.
+- Support functional shooting and ammunition consumption.
+- Allow the initially visible enemy to take damage and be defeated.
+- Keep the gameplay scene sufficiently unobstructed.
+- Support a meaningful victory, defeat, and restart experience.
+
+Do not stop at a title screen, static mockup, or partially implemented prototype.
+
+**Deliver a complete, functional browser game.**

@@ -1,0 +1,181 @@
+{
+  "archive_sha256": "aa4e45c6dc31e929501fac2224ef76a33b0625f3514ff1f2f61cbf7b2a4f1c86",
+  "by_architecture": {
+    "A": {
+      "ammo_shot_delta_mismatch": 0,
+      "attempts": 10,
+      "combat_probe_shots_delta_distribution": {
+        "3": 1,
+        "5": 4,
+        "6": 2
+      },
+      "combat_probe_with_before_after": 7,
+      "combat_start_enemy_count_distribution": {
+        "4": 2,
+        "5": 2,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "delivered": 10,
+      "enemy_defeated": 7,
+      "hud_pass": 8,
+      "hud_pass_runtime_fail": 1,
+      "hud_pass_zero_area": 0,
+      "pass_playing": 4,
+      "pass_victory": 0,
+      "plan_text_indicators": {},
+      "playing_after_confirmed_kill": 7,
+      "source_text_indicators": {
+        "ammo": 10,
+        "collision": 9,
+        "cooldown": 10,
+        "defeat": 10,
+        "getSnapshot": 10,
+        "health": 10,
+        "restart": 10,
+        "victory": 10
+      },
+      "translation_pass_with_rotation_ge_0_12": 0,
+      "verified_pass": 4,
+      "victory_after_probe": 0,
+      "victory_with_survivors": 0
+    },
+    "B": {
+      "ammo_shot_delta_mismatch": 0,
+      "attempts": 10,
+      "combat_probe_shots_delta_distribution": {
+        "0": 1,
+        "5": 2,
+        "6": 3,
+        "8": 1
+      },
+      "combat_probe_with_before_after": 7,
+      "combat_start_enemy_count_distribution": {
+        "3": 1,
+        "5": 6
+      },
+      "delivered": 10,
+      "enemy_defeated": 4,
+      "hud_pass": 9,
+      "hud_pass_runtime_fail": 4,
+      "hud_pass_zero_area": 1,
+      "pass_playing": 2,
+      "pass_victory": 0,
+      "plan_text_indicators": {},
+      "playing_after_confirmed_kill": 4,
+      "source_text_indicators": {
+        "ammo": 10,
+        "collision": 10,
+        "cooldown": 10,
+        "defeat": 10,
+        "getSnapshot": 10,
+        "health": 10,
+        "restart": 8,
+        "victory": 10
+      },
+      "translation_pass_with_rotation_ge_0_12": 0,
+      "verified_pass": 2,
+      "victory_after_probe": 0,
+      "victory_with_survivors": 0
+    },
+    "C": {
+      "ammo_shot_delta_mismatch": 0,
+      "attempts": 10,
+      "combat_probe_shots_delta_distribution": {
+        "5": 2,
+        "6": 7
+      },
+      "combat_probe_with_before_after": 9,
+      "combat_start_enemy_count_distribution": {
+        "1": 8,
+        "3": 1
+      },
+      "delivered": 10,
+      "enemy_defeated": 9,
+      "hud_pass": 9,
+      "hud_pass_runtime_fail": 0,
+      "hud_pass_zero_area": 0,
+      "pass_playing": 0,
+      "pass_victory": 3,
+      "plan_text_indicators": {
+        "at least one enemy": 10,
+        "collision": 10,
+        "defeat": 10,
+        "restart": 10
+      },
+      "playing_after_confirmed_kill": 1,
+      "source_text_indicators": {
+        "ammo": 10,
+        "collision": 10,
+        "cooldown": 10,
+        "defeat": 10,
+        "getSnapshot": 10,
+        "health": 10,
+        "restart": 10,
+        "victory": 10
+      },
+      "translation_pass_with_rotation_ge_0_12": 0,
+      "valid_archived_plans": 10,
+      "verified_pass": 3,
+      "victory_after_probe": 8,
+      "victory_with_survivors": 0
+    },
+    "D": {
+      "ammo_shot_delta_mismatch": 0,
+      "attempts": 10,
+      "combat_probe_shots_delta_distribution": {
+        "3": 1,
+        "5": 1,
+        "6": 6
+      },
+      "combat_probe_with_before_after": 8,
+      "combat_start_enemy_count_distribution": {
+        "1": 7,
+        "3": 1
+      },
+      "delivered": 8,
+      "enemy_defeated": 8,
+      "hud_pass": 8,
+      "hud_pass_runtime_fail": 0,
+      "hud_pass_zero_area": 0,
+      "missing_submission": 2,
+      "pass_playing": 1,
+      "pass_victory": 1,
+      "plan_text_indicators": {
+        "at least one enemy": 8,
+        "collision": 8,
+        "defeat": 8,
+        "restart": 8
+      },
+      "playing_after_confirmed_kill": 1,
+      "source_text_indicators": {
+        "ammo": 8,
+        "collision": 8,
+        "cooldown": 8,
+        "defeat": 8,
+        "getSnapshot": 8,
+        "health": 8,
+        "restart": 8,
+        "victory": 8
+      },
+      "translation_pass_with_rotation_ge_0_12": 0,
+      "valid_archived_plans": 8,
+      "verified_pass": 2,
+      "victory_after_probe": 7,
+      "victory_with_survivors": 0
+    }
+  },
+  "final_submission_hashes_verified": 38,
+  "frozen_revision": "4aa67587215c5d31f8136211a09a1a2d1030e3e3",
+  "frozen_source_hashes_verified": 9,
+  "limitations": [
+    "Combat counters and state are application-reported telemetry, not independent source semantics.",
+    "Source and plan markers include comments and identifiers; no claim of working functionality.",
+    "Missing and blocked probes are not failures of untested requirements.",
+    "Full source-level enemy-count classification in companion report is a manual audit.",
+    "No per-game identities included. Aggregate patterns may nonetheless weaken reviewer blinding."
+  ],
+  "scope": "Exploratory aggregate audit; original verdicts unchanged; no game code executed",
+  "verifier_version": "0.2.3"
+}

@@ -1,0 +1,2542 @@
+{
+  "aggregate": {
+    "A": {
+      "final_source_labels": {
+        "correct_signs": 10
+      },
+      "initial_runtime_labels": {
+        "expected_signs": 7,
+        "unmeasured": 3
+      },
+      "initial_source_labels": {
+        "correct_signs": 10
+      },
+      "n": 10,
+      "plan_labels": {
+        "not_applicable": 10
+      },
+      "wrong_code_without_wrong_plan": 0,
+      "wrong_plan_wrong_code": 0
+    },
+    "B": {
+      "final_source_labels": {
+        "correct_signs": 8,
+        "reversed": 2
+      },
+      "initial_runtime_labels": {
+        "expected_signs": 6,
+        "reversed_pair": 1,
+        "unmeasured": 3
+      },
+      "initial_source_labels": {
+        "correct_signs": 8,
+        "reversed": 2
+      },
+      "n": 10,
+      "plan_labels": {
+        "ambiguous": 3,
+        "correct": 3,
+        "wrong": 4
+      },
+      "wrong_code_without_wrong_plan": 0,
+      "wrong_plan_wrong_code": 2
+    },
+    "C": {
+      "final_source_labels": {
+        "correct_signs": 4,
+        "reversed": 6
+      },
+      "initial_runtime_labels": {
+        "expected_signs": 4,
+        "reversed_pair": 3,
+        "unmeasured": 1,
+        "zero_pair": 2
+      },
+      "initial_source_labels": {
+        "correct_signs": 4,
+        "reversed": 6
+      },
+      "n": 10,
+      "plan_labels": {
+        "ambiguous": 7,
+        "wrong": 3
+      },
+      "wrong_code_without_wrong_plan": 4,
+      "wrong_plan_wrong_code": 2
+    },
+    "CD": {
+      "final_source_labels": {
+        "correct_signs": 11,
+        "reversed": 7
+      },
+      "initial_runtime_labels": {
+        "expected_signs": 6,
+        "reversed_pair": 8,
+        "unmeasured": 1,
+        "zero_pair": 3
+      },
+      "initial_source_labels": {
+        "correct_signs": 6,
+        "reversed": 12
+      },
+      "n": 18,
+      "plan_labels": {
+        "ambiguous": 11,
+        "wrong": 7
+      },
+      "wrong_code_without_wrong_plan": 6,
+      "wrong_plan_wrong_code": 6
+    },
+    "D": {
+      "final_source_labels": {
+        "correct_signs": 7,
+        "reversed": 1
+      },
+      "initial_runtime_labels": {
+        "expected_signs": 2,
+        "reversed_pair": 5,
+        "zero_pair": 1
+      },
+      "initial_source_labels": {
+        "correct_signs": 2,
+        "reversed": 6
+      },
+      "n": 8,
+      "plan_labels": {
+        "ambiguous": 4,
+        "wrong": 4
+      },
+      "wrong_code_without_wrong_plan": 2,
+      "wrong_plan_wrong_code": 4
+    },
+    "all": {
+      "final_source_labels": {
+        "correct_signs": 29,
+        "reversed": 9
+      },
+      "initial_runtime_labels": {
+        "expected_signs": 19,
+        "reversed_pair": 9,
+        "unmeasured": 7,
+        "zero_pair": 3
+      },
+      "initial_source_labels": {
+        "correct_signs": 24,
+        "reversed": 14
+      },
+      "n": 38,
+      "plan_labels": {
+        "ambiguous": 14,
+        "correct": 3,
+        "not_applicable": 10,
+        "wrong": 11
+      },
+      "wrong_code_without_wrong_plan": 6,
+      "wrong_plan_wrong_code": 8
+    }
+  },
+  "archive_sha256": "aa4e45c6dc31e929501fac2224ef76a33b0625f3514ff1f2f61cbf7b2a4f1c86",
+  "coordinate_spec": "## 5. Coordinate system\n\nUse the following conventions:\n\n- Positive X points right/east.\n- Positive Y points down/south.\n- Player angle is measured in radians.\n- Angle 0 faces positive X.\n- Positive angle rotation is visually clockwise.\n\nMovement rules:\n\n- W/S move along the player's facing vector.\n- A/D move perpendicular to the player's facing direction.\n- Right Arrow increases the player angle.\n- Left Arrow decreases the player angle.\n\n",
+  "frozen_commit": "4aa67587215c5d31f8136211a09a1a2d1030e3e3",
+  "frozen_source_hashes": 9,
+  "method": "Manually reviewed semantic labels with archived plan excerpts, source line ranges, direct mutation anchor history and runtime metrics. Ambiguous means no unambiguous explicit key-to-vector sign assignment. Correct source signs do not prove working controls. Replay of direct writes/edits only; no archived commands executed. Anchor occurrence is not proof of first semantic introduction.",
+  "scope": "A/B/C final submissions and D diagnostic-00 pre-repair; D final source label separately",
+  "slots": [
+    {
+      "arm": "A",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.5865199999999997,
+              "visualChangedRatio": 0.69921875
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.5865199999999997,
+              "visualChangedRatio": 0.205078125
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "5250109cf7cf6d987871296e181b1c2cecbb5fda53c96fa7bed7ce81bd6f51f5",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.5865199999999997,
+              "visualChangedRatio": 0.69921875
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.5865199999999997,
+              "visualChangedRatio": 0.205078125
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "5250109cf7cf6d987871296e181b1c2cecbb5fda53c96fa7bed7ce81bd6f51f5",
+      "initial_verdict": "FAIL",
+      "plan_label": "not_applicable",
+      "slot": "001-A",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "B",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.7999999999999998,
+              "visualChangedRatio": 0.9947916666666666
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.8,
+              "visualChangedRatio": 0.4166666666666667
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "reversed_pair"
+      },
+      "final_sha256": "2d7e2844f9a51caf558d38329490f1c15fd86ada13d8a505528a97566d163121",
+      "final_source_label": "reversed",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.7999999999999998,
+              "visualChangedRatio": 0.9947916666666666
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.8,
+              "visualChangedRatio": 0.4166666666666667
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "reversed_pair"
+      },
+      "initial_sha256": "2d7e2844f9a51caf558d38329490f1c15fd86ada13d8a505528a97566d163121",
+      "initial_verdict": "FAIL",
+      "plan_label": "wrong",
+      "slot": "002-B",
+      "source_label": "reversed"
+    },
+    {
+      "arm": "C",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "PASS",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": -6.827871601444713e-15,
+              "right": -0.8000999999999945,
+              "visualChangedRatio": 0.24153645833333334
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 4.9960036108132044e-15,
+              "right": 0.7997999999999961,
+              "visualChangedRatio": 0.240234375
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "ff017325a2bda9fb3a058613055ed2bbc9819c81c6f4d13f3c917abe5cadc992",
+      "final_source_label": "correct_signs",
+      "final_verdict": "PASS",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": -6.827871601444713e-15,
+              "right": -0.8000999999999945,
+              "visualChangedRatio": 0.24153645833333334
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 4.9960036108132044e-15,
+              "right": 0.7997999999999961,
+              "visualChangedRatio": 0.240234375
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "ff017325a2bda9fb3a058613055ed2bbc9819c81c6f4d13f3c917abe5cadc992",
+      "initial_verdict": "PASS",
+      "plan_label": "wrong",
+      "slot": "003-C",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "D",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0.30000000000000004,
+              "right": -0.30000000000000004,
+              "visualChangedRatio": 0.23697916666666666
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.8004000000000002,
+              "visualChangedRatio": 0.5052083333333334
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "85c3bc8124c289ddc024fceb5a0122b44b9b26761445cd84e76b978bdd2bbd1c",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "diagnostic-00",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.8001,
+              "visualChangedRatio": 0.9791666666666666
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.8001,
+              "visualChangedRatio": 0.3444010416666667
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "reversed_pair"
+      },
+      "initial_sha256": "6f4fea2a9a18db40e4ad451eca0e896596ecb8649304c1a8898f846416755611",
+      "initial_verdict": "FAIL",
+      "plan_label": "wrong",
+      "slot": "004-D",
+      "source_label": "reversed"
+    },
+    {
+      "arm": "B",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "PASS",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7467999999999999,
+              "visualChangedRatio": 0.3756510416666667
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.7467999999999999,
+              "visualChangedRatio": 0.11653645833333333
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "7137f357c06f52214043731c51008fe79141c01ac186ce13b8fbc5e1690662f1",
+      "final_source_label": "correct_signs",
+      "final_verdict": "PASS",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7467999999999999,
+              "visualChangedRatio": 0.3756510416666667
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.7467999999999999,
+              "visualChangedRatio": 0.11653645833333333
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "7137f357c06f52214043731c51008fe79141c01ac186ce13b8fbc5e1690662f1",
+      "initial_verdict": "PASS",
+      "plan_label": "wrong",
+      "slot": "005-B",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "D",
+      "final_evaluation_status": "NO_SUBMISSION",
+      "final_runtime": null,
+      "initial_runtime": null,
+      "plan_label": "unavailable",
+      "slot": "006-D",
+      "source_label": null
+    },
+    {
+      "arm": "A",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.6400000000000006,
+              "visualChangedRatio": 0.10481770833333333
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.6400000000000006,
+              "visualChangedRatio": 0.09114583333333333
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "c6aedebb69ee525d51f9369bed82879d2e3ebc0ff0c41f43ce9a1aebd21842c1",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.6400000000000006,
+              "visualChangedRatio": 0.10481770833333333
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.6400000000000006,
+              "visualChangedRatio": 0.09114583333333333
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "c6aedebb69ee525d51f9369bed82879d2e3ebc0ff0c41f43ce9a1aebd21842c1",
+      "initial_verdict": "FAIL",
+      "plan_label": "not_applicable",
+      "slot": "007-A",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "C",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "PASS",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.8001000000000023,
+              "visualChangedRatio": 0.5006510416666666
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.799800000000003,
+              "visualChangedRatio": 0.40625
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "d160040750b218889caa0a09857d59b61f2785b0dc0487603a5c3117f167f8cf",
+      "final_source_label": "correct_signs",
+      "final_verdict": "PASS",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.8001000000000023,
+              "visualChangedRatio": 0.5006510416666666
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.799800000000003,
+              "visualChangedRatio": 0.40625
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "d160040750b218889caa0a09857d59b61f2785b0dc0487603a5c3117f167f8cf",
+      "initial_verdict": "PASS",
+      "plan_label": "ambiguous",
+      "slot": "008-C",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "C",
+      "direct_replay_final_exact": false,
+      "direct_replay_skipped_edits": 2,
+      "final_evaluation_status": "CONTRACT_FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {},
+            "status": "INCONCLUSIVE"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {},
+            "status": "INCONCLUSIVE"
+          }
+        ],
+        "direction": "unmeasured"
+      },
+      "final_sha256": "e7393215ca7eb59d2d1f6f2739e405f2a6b47d9c7b0f9889b1d5e5c66d0246e7",
+      "final_source_label": "reversed",
+      "final_verdict": "CONTRACT_FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {},
+            "status": "INCONCLUSIVE"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {},
+            "status": "INCONCLUSIVE"
+          }
+        ],
+        "direction": "unmeasured"
+      },
+      "initial_sha256": "e7393215ca7eb59d2d1f6f2739e405f2a6b47d9c7b0f9889b1d5e5c66d0246e7",
+      "initial_verdict": "CONTRACT_FAIL",
+      "plan_label": "ambiguous",
+      "slot": "009-C",
+      "source_label": "reversed"
+    },
+    {
+      "arm": "A",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "PASS",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.6699999999999999,
+              "visualChangedRatio": 0.16015625
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.6699999999999999,
+              "visualChangedRatio": 0.9622395833333334
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "bcb98affda1bb1f096f35b203579e629441bd665c95718e24eb5aa4891ab4288",
+      "final_source_label": "correct_signs",
+      "final_verdict": "PASS",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.6699999999999999,
+              "visualChangedRatio": 0.16015625
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.6699999999999999,
+              "visualChangedRatio": 0.9622395833333334
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "bcb98affda1bb1f096f35b203579e629441bd665c95718e24eb5aa4891ab4288",
+      "initial_verdict": "PASS",
+      "plan_label": "not_applicable",
+      "slot": "010-A",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "D",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "PASS",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7997999999999998,
+              "visualChangedRatio": 0.376953125
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.8001000000000005,
+              "visualChangedRatio": 0.94140625
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "55233fb7937d5614f05b64395b8e1d6d6ac7daacc24b384423d64c87044ca7c2",
+      "final_source_label": "correct_signs",
+      "final_verdict": "PASS",
+      "initial_checkpoint": "diagnostic-00",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.7998000000000003,
+              "visualChangedRatio": 0.94140625
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7998000000000001,
+              "visualChangedRatio": 0.3763020833333333
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "reversed_pair"
+      },
+      "initial_sha256": "87bc670b980b19a58d78d6dc013cc4ebf3c0ec96c3d767f4424c212a53662aab",
+      "initial_verdict": "FAIL",
+      "plan_label": "ambiguous",
+      "slot": "011-D",
+      "source_label": "reversed"
+    },
+    {
+      "arm": "B",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_left",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          },
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_right",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          }
+        ],
+        "direction": "unmeasured"
+      },
+      "final_sha256": "1a1eba1e37dceaa7fd6dab092a99be6131174dc92aa32bb9439fd8b9fc815113",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_left",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          },
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_right",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          }
+        ],
+        "direction": "unmeasured"
+      },
+      "initial_sha256": "1a1eba1e37dceaa7fd6dab092a99be6131174dc92aa32bb9439fd8b9fc815113",
+      "initial_verdict": "FAIL",
+      "plan_label": "ambiguous",
+      "slot": "012-B",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "D",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 4.899199519988984e-17,
+              "right": -0.8000999999999996,
+              "visualChangedRatio": 0.9153645833333334
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": -4.899199519988984e-17,
+              "right": 0.8000999999999996,
+              "visualChangedRatio": 0.3743489583333333
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "42f00e8f18c32f5c0de1ea3efcdf18aeae139f2d1472b460a3bcc406bac8ce0f",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "diagnostic-00",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": -4.897362549790262e-17,
+              "right": 0.7997999999999994,
+              "visualChangedRatio": 0.3743489583333333
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 4.899199519988984e-17,
+              "right": -0.8000999999999996,
+              "visualChangedRatio": 0.9153645833333334
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "reversed_pair"
+      },
+      "initial_sha256": "bd0693e3804a36e12d9238c6af425a86b0dd81c4ef7319d8d8050906fca7cf09",
+      "initial_verdict": "FAIL",
+      "plan_label": "wrong",
+      "slot": "013-D",
+      "source_label": "reversed"
+    },
+    {
+      "arm": "C",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.9330999999999987,
+              "visualChangedRatio": 0.4967447916666667
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.29119999999999924,
+              "visualChangedRatio": 0.318359375
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "reversed_pair"
+      },
+      "final_sha256": "e985a894e7b4cafdcf0111a8e61dfc0292172769e0092318332ea2c8740aab41",
+      "final_source_label": "reversed",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.9330999999999987,
+              "visualChangedRatio": 0.4967447916666667
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.29119999999999924,
+              "visualChangedRatio": 0.318359375
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "reversed_pair"
+      },
+      "initial_sha256": "e985a894e7b4cafdcf0111a8e61dfc0292172769e0092318332ea2c8740aab41",
+      "initial_verdict": "FAIL",
+      "plan_label": "wrong",
+      "slot": "014-C",
+      "source_label": "reversed"
+    },
+    {
+      "arm": "B",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7503000000000029,
+              "visualChangedRatio": 0.0859375
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.7503000000000011,
+              "visualChangedRatio": 0.10416666666666667
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "2dc7b2fc18f02e53651f7554d4594268c51c3c3823ad5c6b72009325abadbaad",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7503000000000029,
+              "visualChangedRatio": 0.0859375
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.7503000000000011,
+              "visualChangedRatio": 0.10416666666666667
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "2dc7b2fc18f02e53651f7554d4594268c51c3c3823ad5c6b72009325abadbaad",
+      "initial_verdict": "FAIL",
+      "plan_label": "correct",
+      "slot": "015-B",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "A",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {},
+            "status": "INCONCLUSIVE"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {},
+            "status": "INCONCLUSIVE"
+          }
+        ],
+        "direction": "unmeasured"
+      },
+      "final_sha256": "7698af815034b81b5d08c369f4457b4187764d491a20ebf95e88bd19a3bcf20e",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {},
+            "status": "INCONCLUSIVE"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {},
+            "status": "INCONCLUSIVE"
+          }
+        ],
+        "direction": "unmeasured"
+      },
+      "initial_sha256": "7698af815034b81b5d08c369f4457b4187764d491a20ebf95e88bd19a3bcf20e",
+      "initial_verdict": "FAIL",
+      "plan_label": "not_applicable",
+      "slot": "016-A",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "A",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.28000000000000025,
+              "visualChangedRatio": 0.20052083333333334
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.6400000000000006,
+              "visualChangedRatio": 0.23177083333333334
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "c6200d0f94fe740e661666e446b6db7a6380eafd129976b3faa45363651e6771",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.28000000000000025,
+              "visualChangedRatio": 0.20052083333333334
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.6400000000000006,
+              "visualChangedRatio": 0.23177083333333334
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "c6200d0f94fe740e661666e446b6db7a6380eafd129976b3faa45363651e6771",
+      "initial_verdict": "FAIL",
+      "plan_label": "not_applicable",
+      "slot": "017-A",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "D",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7495000000000003,
+              "visualChangedRatio": 0.3548177083333333
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 1.3334999999999995,
+              "visualChangedRatio": 0.9850260416666666
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "73f598fe880ff8a4c64ee3a4290efb6ecdf7692f857f8233da4d3c3a5c42cbfd",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "diagnostic-00",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7499999999999996,
+              "visualChangedRatio": 0.3561197916666667
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.8001,
+              "visualChangedRatio": 0.5631510416666666
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "b9bc63eab8fa1908c32cf1c9bc4ec432c47108ceb8fed5a8f2a6dd0e79e9f7e4",
+      "initial_verdict": "FAIL",
+      "plan_label": "ambiguous",
+      "slot": "018-D",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "C",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 1.066800000000001,
+              "visualChangedRatio": 0.8470052083333334
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -1.0668000000000004,
+              "visualChangedRatio": 0.24739583333333334
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "reversed_pair"
+      },
+      "final_sha256": "496a4dc600dd02d67b42b21bbadc1a13408470b04b0f9664bea546ebc2e0bda5",
+      "final_source_label": "reversed",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 1.066800000000001,
+              "visualChangedRatio": 0.8470052083333334
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -1.0668000000000004,
+              "visualChangedRatio": 0.24739583333333334
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "reversed_pair"
+      },
+      "initial_sha256": "496a4dc600dd02d67b42b21bbadc1a13408470b04b0f9664bea546ebc2e0bda5",
+      "initial_verdict": "FAIL",
+      "plan_label": "wrong",
+      "slot": "019-C",
+      "source_label": "reversed"
+    },
+    {
+      "arm": "B",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": -1.4804884954089381e-06,
+              "right": -0.8061017305513045,
+              "visualChangedRatio": 0.0026041666666666665
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 1.4804884950758712e-06,
+              "right": 0.8061017305513045,
+              "visualChangedRatio": 0.00390625
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "ca1a509dfbe1cf4d759db09c97d5f13773a27e16564016073f2e98f0e2ab99ab",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": -1.4804884954089381e-06,
+              "right": -0.8061017305513045,
+              "visualChangedRatio": 0.0026041666666666665
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 1.4804884950758712e-06,
+              "right": 0.8061017305513045,
+              "visualChangedRatio": 0.00390625
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "ca1a509dfbe1cf4d759db09c97d5f13773a27e16564016073f2e98f0e2ab99ab",
+      "initial_verdict": "FAIL",
+      "plan_label": "correct",
+      "slot": "020-B",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "B",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.9330999999999989,
+              "visualChangedRatio": 0.494140625
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.9334499999999992,
+              "visualChangedRatio": 0.9505208333333334
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "49cbc6870151b6bffd60a795f4e7968a69f28b6aa9f5707ab86d40a6b0f16cde",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.9330999999999989,
+              "visualChangedRatio": 0.494140625
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.9334499999999992,
+              "visualChangedRatio": 0.9505208333333334
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "49cbc6870151b6bffd60a795f4e7968a69f28b6aa9f5707ab86d40a6b0f16cde",
+      "initial_verdict": "FAIL",
+      "plan_label": "correct",
+      "slot": "021-B",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "C",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.7467600000000036,
+              "visualChangedRatio": 0.296875
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7467599999999983,
+              "visualChangedRatio": 0.60546875
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "reversed_pair"
+      },
+      "final_sha256": "1c6c700705e463e68fcdb50f8bbe046b375fe63e42a444ecd2582e43312ca4aa",
+      "final_source_label": "reversed",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.7467600000000036,
+              "visualChangedRatio": 0.296875
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7467599999999983,
+              "visualChangedRatio": 0.60546875
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "reversed_pair"
+      },
+      "initial_sha256": "1c6c700705e463e68fcdb50f8bbe046b375fe63e42a444ecd2582e43312ca4aa",
+      "initial_verdict": "FAIL",
+      "plan_label": "ambiguous",
+      "slot": "022-C",
+      "source_label": "reversed"
+    },
+    {
+      "arm": "A",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "PASS",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7500000000000018,
+              "visualChangedRatio": 0.28125
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.799800000000003,
+              "visualChangedRatio": 0.1640625
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "6e763b7340b501351d856715eb411fd26c69c71f70b902e446d42628cf583cbd",
+      "final_source_label": "correct_signs",
+      "final_verdict": "PASS",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7500000000000018,
+              "visualChangedRatio": 0.28125
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.799800000000003,
+              "visualChangedRatio": 0.1640625
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "6e763b7340b501351d856715eb411fd26c69c71f70b902e446d42628cf583cbd",
+      "initial_verdict": "PASS",
+      "plan_label": "not_applicable",
+      "slot": "023-A",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "D",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7467599999999983,
+              "visualChangedRatio": 0.17838541666666666
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.7467599999999983,
+              "visualChangedRatio": 0.14583333333333334
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "a0fc10b9f033cf6792f43625f427b8bb18624697e87020a7db964074421015d3",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "diagnostic-00",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0,
+              "visualChangedRatio": 0
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0,
+              "visualChangedRatio": 0
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "zero_pair"
+      },
+      "initial_sha256": "4e1e6ca1048779ce6d43b25cf973ae167edc873fb2b1448d843b60e36c02cd3e",
+      "initial_verdict": "FAIL",
+      "plan_label": "wrong",
+      "slot": "024-D",
+      "source_label": "reversed"
+    },
+    {
+      "arm": "C",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.8001000000000023,
+              "visualChangedRatio": 0.087890625
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.8001000000000005,
+              "visualChangedRatio": 0.0859375
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "faeba2d223d0835dd28cb888f3f7642dc691e708195d86c769784c14f2abee23",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.8001000000000023,
+              "visualChangedRatio": 0.087890625
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.8001000000000005,
+              "visualChangedRatio": 0.0859375
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "faeba2d223d0835dd28cb888f3f7642dc691e708195d86c769784c14f2abee23",
+      "initial_verdict": "FAIL",
+      "plan_label": "ambiguous",
+      "slot": "025-C",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "B",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_left",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          },
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_right",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          }
+        ],
+        "direction": "unmeasured"
+      },
+      "final_sha256": "855a743f55f6e7fd3d102350f03fdeabcd59f3b2f2c7731414d659af5f7c1688",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_left",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          },
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_right",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          }
+        ],
+        "direction": "unmeasured"
+      },
+      "initial_sha256": "855a743f55f6e7fd3d102350f03fdeabcd59f3b2f2c7731414d659af5f7c1688",
+      "initial_verdict": "FAIL",
+      "plan_label": "ambiguous",
+      "slot": "026-B",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "D",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "PASS",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.8000999999999996,
+              "visualChangedRatio": 0.10221354166666667
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.8001,
+              "visualChangedRatio": 0.052083333333333336
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "2b62777da1c2e2feb6bb32734687afd1106bfcbee531a6a0c4149c47206c6763",
+      "final_source_label": "correct_signs",
+      "final_verdict": "PASS",
+      "initial_checkpoint": "diagnostic-00",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.8000999999999996,
+              "visualChangedRatio": 0.052083333333333336
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7995000000000001,
+              "visualChangedRatio": 0.10286458333333333
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "reversed_pair"
+      },
+      "initial_sha256": "12326b530df9cbac7b7c40c47856201679e96c9f3a980725dfdc0c488ec5d51d",
+      "initial_verdict": "FAIL",
+      "plan_label": "ambiguous",
+      "slot": "027-D",
+      "source_label": "reversed"
+    },
+    {
+      "arm": "A",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "PASS",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.5333999999999985,
+              "visualChangedRatio": 0.2975260416666667
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.5333999999999981,
+              "visualChangedRatio": 0.755859375
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "4f1346947062ba692ad2f50d1e0e0bc58b1a3e429f28934c6943dc16e23a28bc",
+      "final_source_label": "correct_signs",
+      "final_verdict": "PASS",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.5333999999999985,
+              "visualChangedRatio": 0.2975260416666667
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.5333999999999981,
+              "visualChangedRatio": 0.755859375
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "4f1346947062ba692ad2f50d1e0e0bc58b1a3e429f28934c6943dc16e23a28bc",
+      "initial_verdict": "PASS",
+      "plan_label": "not_applicable",
+      "slot": "028-A",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "D",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": -3.2661330133259836e-17,
+              "right": 0.5333999999999988,
+              "visualChangedRatio": 0.26171875
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 3.266133013325982e-17,
+              "right": -0.5333999999999985,
+              "visualChangedRatio": 0.22005208333333334
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "reversed_pair"
+      },
+      "final_sha256": "e9984c1aed471c18804c50a015ab1b39a9f35e6940b30aaba30cc8bc6a31530c",
+      "final_source_label": "reversed",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "diagnostic-00",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": -3.2661330133259806e-17,
+              "right": 0.5333999999999983,
+              "visualChangedRatio": 0.26171875
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 3.264908366526835e-17,
+              "right": -0.5331999999999986,
+              "visualChangedRatio": 0.22005208333333334
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "reversed_pair"
+      },
+      "initial_sha256": "e9984c1aed471c18804c50a015ab1b39a9f35e6940b30aaba30cc8bc6a31530c",
+      "initial_verdict": "FAIL",
+      "plan_label": "wrong",
+      "slot": "029-D",
+      "source_label": "reversed"
+    },
+    {
+      "arm": "A",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_left",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          },
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_right",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          }
+        ],
+        "direction": "unmeasured"
+      },
+      "final_sha256": "4da086d87e76daeba8706173acb104fc0c4925222df0cc647c1054c757db36c1",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_left",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          },
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_right",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          }
+        ],
+        "direction": "unmeasured"
+      },
+      "initial_sha256": "4da086d87e76daeba8706173acb104fc0c4925222df0cc647c1054c757db36c1",
+      "initial_verdict": "FAIL",
+      "plan_label": "not_applicable",
+      "slot": "030-A",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "B",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "PASS",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.6664999999999994,
+              "visualChangedRatio": 0.6783854166666666
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.6664999999999992,
+              "visualChangedRatio": 0.716796875
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "969cf736bf01e91e0bc270a0bb6d01ffa4fe53fc46dc5add2e202f2ff123145a",
+      "final_source_label": "correct_signs",
+      "final_verdict": "PASS",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.6664999999999994,
+              "visualChangedRatio": 0.6783854166666666
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.6664999999999992,
+              "visualChangedRatio": 0.716796875
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "969cf736bf01e91e0bc270a0bb6d01ffa4fe53fc46dc5add2e202f2ff123145a",
+      "initial_verdict": "PASS",
+      "plan_label": "ambiguous",
+      "slot": "031-B",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "C",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0,
+              "visualChangedRatio": 0
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0,
+              "visualChangedRatio": 0
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "zero_pair"
+      },
+      "final_sha256": "870772d1ffc2033d168238d470965b1dac43e692f8fc2f4bfc51584ee3e5b7d6",
+      "final_source_label": "reversed",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0,
+              "visualChangedRatio": 0
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0,
+              "visualChangedRatio": 0
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "zero_pair"
+      },
+      "initial_sha256": "870772d1ffc2033d168238d470965b1dac43e692f8fc2f4bfc51584ee3e5b7d6",
+      "initial_verdict": "FAIL",
+      "plan_label": "ambiguous",
+      "slot": "032-C",
+      "source_label": "reversed"
+    },
+    {
+      "arm": "A",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "INCONCLUSIVE",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {},
+            "status": "INCONCLUSIVE"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {},
+            "status": "INCONCLUSIVE"
+          }
+        ],
+        "direction": "unmeasured"
+      },
+      "final_sha256": "d62c0f2fa112e53b2aa885f48411bd436e3f58126937607f252cacadd008b356",
+      "final_source_label": "correct_signs",
+      "final_verdict": "INCONCLUSIVE",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {},
+            "status": "INCONCLUSIVE"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {},
+            "status": "INCONCLUSIVE"
+          }
+        ],
+        "direction": "unmeasured"
+      },
+      "initial_sha256": "d62c0f2fa112e53b2aa885f48411bd436e3f58126937607f252cacadd008b356",
+      "initial_verdict": "INCONCLUSIVE",
+      "plan_label": "not_applicable",
+      "slot": "033-A",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "C",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0,
+              "visualChangedRatio": 0.007161458333333333
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0,
+              "visualChangedRatio": 0.009765625
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "zero_pair"
+      },
+      "final_sha256": "829fefef8cc0c0268bea54ac6fcce38b2d3b34a30d0e1c3e71112e6782362f65",
+      "final_source_label": "reversed",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0,
+              "visualChangedRatio": 0.007161458333333333
+            },
+            "status": "FAIL"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0,
+              "visualChangedRatio": 0.009765625
+            },
+            "status": "FAIL"
+          }
+        ],
+        "direction": "zero_pair"
+      },
+      "initial_sha256": "829fefef8cc0c0268bea54ac6fcce38b2d3b34a30d0e1c3e71112e6782362f65",
+      "initial_verdict": "FAIL",
+      "plan_label": "ambiguous",
+      "slot": "034-C",
+      "source_label": "reversed"
+    },
+    {
+      "arm": "D",
+      "final_evaluation_status": "NO_SUBMISSION",
+      "final_runtime": null,
+      "initial_runtime": null,
+      "plan_label": "unavailable",
+      "slot": "035-D",
+      "source_label": null
+    },
+    {
+      "arm": "B",
+      "direct_replay_final_exact": false,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.9334500000000023,
+              "visualChangedRatio": 0.24088541666666666
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.9331000000000031,
+              "visualChangedRatio": 0.302734375
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "5fc196a523de409e54584f54c1d983f826689b342fcf8f87dc7a8afa350e364b",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.9334500000000023,
+              "visualChangedRatio": 0.24088541666666666
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.9331000000000031,
+              "visualChangedRatio": 0.302734375
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "5fc196a523de409e54584f54c1d983f826689b342fcf8f87dc7a8afa350e364b",
+      "initial_verdict": "FAIL",
+      "plan_label": "wrong",
+      "slot": "036-B",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "B",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_left",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          },
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_right",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          }
+        ],
+        "direction": "unmeasured"
+      },
+      "final_sha256": "8c6c856c7ec8e45af8a2b2448befe31aa94ebed4f63016b0169109465f48e0a8",
+      "final_source_label": "reversed",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_left",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          },
+          {
+            "blocked_by": "runtime_clean",
+            "id": "strafe_right",
+            "metrics": {
+              "runtimeErrors": []
+            },
+            "status": "INCONCLUSIVE"
+          }
+        ],
+        "direction": "unmeasured"
+      },
+      "initial_sha256": "8c6c856c7ec8e45af8a2b2448befe31aa94ebed4f63016b0169109465f48e0a8",
+      "initial_verdict": "FAIL",
+      "plan_label": "wrong",
+      "slot": "037-B",
+      "source_label": "reversed"
+    },
+    {
+      "arm": "D",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "FAIL",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.24975000000000014,
+              "visualChangedRatio": 0.20442708333333334
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.6667500000000004,
+              "visualChangedRatio": 0.2701822916666667
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "0082f8c112cc10b3fea19ba8d9daa3b053f1199450d30e699451e3022a726ce9",
+      "final_source_label": "correct_signs",
+      "final_verdict": "FAIL",
+      "initial_checkpoint": "diagnostic-00",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.24999999999999978,
+              "visualChangedRatio": 0.20442708333333334
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.6667500000000004,
+              "visualChangedRatio": 0.26953125
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "0082f8c112cc10b3fea19ba8d9daa3b053f1199450d30e699451e3022a726ce9",
+      "initial_verdict": "FAIL",
+      "plan_label": "ambiguous",
+      "slot": "038-D",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "C",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "PASS",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7999999999999985,
+              "visualChangedRatio": 0.326171875
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.7999999999999972,
+              "visualChangedRatio": 0.9700520833333334
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "5c9b283687fd4adbff2479b4f1f384fb74c246e4d22ef2bedafd7dcda41990ab",
+      "final_source_label": "correct_signs",
+      "final_verdict": "PASS",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.7999999999999985,
+              "visualChangedRatio": 0.326171875
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.7999999999999972,
+              "visualChangedRatio": 0.9700520833333334
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "5c9b283687fd4adbff2479b4f1f384fb74c246e4d22ef2bedafd7dcda41990ab",
+      "initial_verdict": "PASS",
+      "plan_label": "ambiguous",
+      "slot": "039-C",
+      "source_label": "correct_signs"
+    },
+    {
+      "arm": "A",
+      "direct_replay_final_exact": true,
+      "direct_replay_skipped_edits": 0,
+      "final_evaluation_status": "PASS",
+      "final_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.6080000000000041,
+              "visualChangedRatio": 0.2623697916666667
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.6080000000000041,
+              "visualChangedRatio": 0.23828125
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "final_sha256": "c9c013e8c0d5f69b22d3d9edfe3f567d3ea58a0963c2bacf51696e1385bae1fa",
+      "final_source_label": "correct_signs",
+      "final_verdict": "PASS",
+      "initial_checkpoint": "final_submission",
+      "initial_runtime": {
+        "checks": [
+          {
+            "id": "strafe_left",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": -0.6080000000000041,
+              "visualChangedRatio": 0.2623697916666667
+            },
+            "status": "PASS"
+          },
+          {
+            "id": "strafe_right",
+            "metrics": {
+              "deltaAngle": 0,
+              "forward": 0,
+              "right": 0.6080000000000041,
+              "visualChangedRatio": 0.23828125
+            },
+            "status": "PASS"
+          }
+        ],
+        "direction": "expected_signs"
+      },
+      "initial_sha256": "c9c013e8c0d5f69b22d3d9edfe3f567d3ea58a0963c2bacf51696e1385bae1fa",
+      "initial_verdict": "PASS",
+      "plan_label": "not_applicable",
+      "slot": "040-A",
+      "source_label": "correct_signs"
+    }
+  ]
+}

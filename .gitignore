@@ -1,0 +1,20 @@
+# Local generated evidence and runtime files must remain outside the public tree.
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.log
+*.jsonl
+*.zip
+*.tar.gz
+*.pem
+*.key
+submission/
+sessions/
+runs/
+/marathon-v023/
+joined-review.json
+joined-review.csv
+*private-key*.json

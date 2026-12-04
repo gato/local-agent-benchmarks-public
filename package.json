@@ -1,0 +1,45 @@
+{
+  "name": "local-agent-benchmarks",
+  "version": "1.0.0",
+  "description": "**A local-first, reproducible benchmarking framework for AI coding agents, models, harnesses, and orchestration strategies.**",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --import tsx --test test/*.test.ts",
+    "smoke:fixed": "tsx verifier/browser-game/smoke.ts --html tasks/doom/alpha-repair/fixtures/working-reference/doom.html --out runs/smoke-fixed-ts",
+    "smoke:broken": "tsx verifier/browser-game/smoke.ts --html tasks/doom/alpha-repair/fixtures/broken-alpha/doom.html --out runs/smoke-broken-ts",
+    "render:fixed": "tsx verifier/browser-game/render.ts --html tasks/doom/alpha-repair/fixtures/working-reference/doom.html --out runs/render-fixed-ts",
+    "render:broken": "tsx verifier/browser-game/render.ts --html tasks/doom/alpha-repair/fixtures/broken-alpha/doom.html --out runs/render-broken-ts",
+    "typecheck": "tsc --noEmit",
+    "test:reporter": "tsx --test test/reporter.test.ts",
+    "test:browser": "tsx --test test/browser.test.ts",
+    "test:discovery": "tsx --test test/discovery.test.ts",
+    "test:runner": "tsx --test test/runner.test.ts",
+    "bench": "tsx bin/agent-bench.ts",
+    "test:cli": "tsx --test test/cli.test.ts",
+    "test:behavior": "tsx --test test/behavior.test.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gato/local-agent-benchmarks.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/gato/local-agent-benchmarks/issues"
+  },
+  "homepage": "https://github.com/gato/local-agent-benchmarks#readme",
+  "private": true,
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "playwright": "^1.65.0",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
